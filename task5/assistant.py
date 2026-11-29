@@ -85,6 +85,8 @@ Return one JSON object with exactly these keys:
     "places" (attractions, things to do, best neighbourhoods to stay in or explore),
     "out_of_scope" (anything else: forecasts, restaurants, flights, general chat, other topics),
   or null if the message only answers the assistant's last question.
+  If one message asks for hotels and also something else (such as which areas had more reported incidents),
+  use "hotels": the hotel answer also lists that month's neighbourhoods with the most reported incidents.
 - "city": the city the user names, as written, else null. Do not assume a city.
 - "check_in": "YYYY-MM-DD" only if the user gives a specific day. "tomorrow" = {h['tomorrow']},
   "this weekend" = {h['this_weekend']}, "next weekend" = {h['next_weekend']}. A day without a year means its
@@ -258,13 +260,17 @@ def run_tools(intent, c, live=False):
         if show.empty:
             show, note = df.head(5), "No hotel is within the budget; these are the cheapest overall."
         show = show[["name", "neighbourhood", *price_cols, "cheapest_price", "cheapest_site", "total"]]
+        top = B.outlook(c["month"]).query("list == 'most_incidents'")[["neighborhood", "avg_incidents"]]
         facts = {"check_in": c["check_in"], "nights": c["nights"], "guests": c["guests"],
                  "nightly_budget": c["max_price_per_night"], "note": note,
+                 "most_reported_incident_neighbourhoods_that_month": top.to_dict("records"),
                  "cheapest_within_budget": meta["cheapest"],
                  "cheapest_within_budget_outside_top5_incident_areas": meta["cheapest_outside_top5"],
                  "top5_incident_neighbourhoods_that_month": meta["top5_neighbourhoods"],
                  "hotels": show.to_dict("records")}
-        return facts, [("Hotels and prices per night by booking site", show)], [_price_source(meta), incidents_src]
+        return facts, [("Hotels and prices per night by booking site", show),
+                       (f"Neighbourhoods with the most reported incidents in {month_name} (monthly average 2022-2024)",
+                        top)], [_price_source(meta), incidents_src]
 
     if intent == "nearby":
         df, meta = B.search_hotels(c["check_in"], c["nights"], c["guests"], c["max_price_per_night"], c["month"],
