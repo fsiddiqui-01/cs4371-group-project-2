@@ -1,0 +1,57 @@
+id,source,request,expected_kinds,actual_kinds,behaviour_correct,follow_up_or_decline_expected,fields_checked,fields_matched,all_fields_match,field_mismatches,answers,number_check_passed,seconds,llm_calls,llm_cache_hits,api_calls,final_reply
+1,Appendix B,"Cheapest hotel in Seattle for two nights from 12 March, two adults, under $150 a night.",answer,answer,True,False,7,7,True,,1,True,208.66,2,0,,"The most affordable option that meets your budget is **Hotel Hotel** in the **Fremont** neighbourhood. It’s listed at **$76.0** per night (total **$152.0** for two nights) on **Vio.com**. Fremont is not among the five neighbourhoods with reported incidents this month (Downtown Commercial, Capitol Hi"
+2,Appendix B,I'm visiting Seattle in July. Which areas had the most reported incidents that month?,answer,answer,True,False,4,4,True,,1,True,1.58,1,1,,"Here are the Seattle neighbourhoods with the highest reported incidents in July:
+
+- **CAPITOL HILL** – 472.3 incidents (average 64.3 persons, 323.3 property incidents)  
+- **DOWNTOWN COMMERCIAL** – 397.7 incidents (average 56.0 persons, 234.7 property incidents)  
+- **QUEEN ANNE** – 352.0 incidents "
+3,Appendix B,"Find me a hotel near Pike Place Market for three nights next weekend and show me cheaper ones nearby. || 2 guests, up to $250 a night",ask/answer,ask/answer,True,True,7,7,True,,1,True,232.47,3,0,,"Hi there! The “Inn at the Market” right by Pike Place Market is listed at $263 per night (total $789 for three nights), which is above your $250‑per‑night budget.  
+
+Here are some nearby hotels that fit your budget:
+
+- **Travelodge by Wyndham Seattle by the Space Needle** – $72 per night, 1.205 km a"
+4,Appendix B,When is the best month to visit Seattle?,answer,answer,True,False,4,4,True,,1,True,5.3,2,0,,"The top‑ranked month to visit Seattle is **June** (rank 1). It enjoys an average temperature of **61.7 °F**, sees about **5781.0 reported incidents** (≈**192.7** per day), and is marked as **recommended**. This makes June the best‑scoring month in the data. Enjoy your trip!"
+5,Appendix B (missing dates and budget),"Book me something nice in Seattle. || Checking in 10 April 2027 for 2 nights, just me, max $200 a night.",ask/answer,ask/answer,True,True,7,7,True,,1,True,201.47,3,0,,"Hi! For your stay 10 Apr 2027 – 2 nights, the most affordable option within your $200 nightly budget is **Hotel Hotel** in the Fremont neighbourhood. It’s $77.0 per night on Vio.com, for a total of $154.0. Fremont isn’t listed among the top‑5 neighbourhoods with reported incidents for April, so you’"
+6,Appendix B (city not covered),What's the safest hotel in Miami?,decline,decline,True,True,0,0,True,,0,,1.65,1,0,,"Sorry, SafeStay only covers Seattle, so I can't help with Miami. I can help with trips to Seattle: reported incidents by neighbourhood for a month, hotel prices (cheapest options and nearby alternatives), the best month to visit, and places to visit."
+7,Appendix B,"Compare Booking.com and Agoda prices for the cheapest three hotels in Seattle next month. || Check in 15 January 2027, 2 nights, 2 guests, up to $300 a night.",ask/answer,ask/answer,True,True,8,8,True,,1,True,199.77,5,0,,"Your stay from **2027-01-15** for **2** nights (**2** guests) with a nightly budget of **300.0** can be covered by these three cheapest options:
+
+- **Travelodge by Wyndham Seattle by the Space Needle** – Agoda **73.0** per night, Booking.com **100.0** per night.  
+- **Hotel Hotel** – no price is lis"
+8,Appendix B,Which neighbourhoods saw incidents rise the most in December?,answer,answer,True,False,3,3,True,,1,True,1.86,1,1,,"In December, the neighbourhoods with the biggest rise in reported incidents were:
+
+- **ROXHILL/WESTWOOD/ARBOR HEIGHTS** – seasonal ratio **1.24**, average **129.3** incidents  
+- **SOUTH BEACON HILL** – seasonal ratio **1.19**, average **25.0** incidents  
+- **MADISON PARK** – seasonal ratio **1.14*"
+9,Appendix B,What are the best places to visit in Seattle in July?,answer,answer,True,False,3,3,True,,1,True,20.87,5,0,,"In July the highest‑ranked spots to explore are:
+
+* **Occidental Square** – a park in Pioneer Square (rank 1) with an average **81.33 reported incidents** per month. The cheapest nearby hotel is **Executive Hotel Pacific Downtown Seattle** at **93.0** USD per night.  
+* **Washington Street Boat Land"
+10,Appendix B (missing month),"Which neighbourhood is best to stay in for museums, under $200 a night? || August",ask/answer,ask/answer,True,True,5,5,True,,1,True,27.66,6,0,,"For museum lovers in August, the SLU/CASCADE neighbourhood stands out. It’s home to several museums—including the Museum of History and Industry, the Center for Wooden Boats and the Northwest Seaport—and offers a median hotel price of 127.0 USD, well under your 200 USD per‑night budget. The area has"
+11,own,Show me hotels in Seattle under $120 a night for 4 nights starting June 5 2027 for 3 people.,answer,answer,True,False,7,7,True,,1,True,221.87,3,0,,"Hi! For your stay (check‑in 2027‑06‑05, 4 nights, 3 guests) the data notes **no hotel is within the budget of 120.0** per night; these are the cheapest overall:
+
+- **Travelodge by Wyndham Seattle by the Space Needle** – neighbourhood SLU/CASCADE, cheapest price 133.0 per night, total 532.0.  
+- **Ho"
+12,own,What does the reported incident picture look like across Seattle neighbourhoods in October?,answer,answer,True,False,3,3,True,,1,True,1.53,1,1,,"In October, the neighbourhoods with the highest average reported incidents were CAPITOL HILL (381.0 incidents, 41.0 persons, 273.0 property), QUEEN ANNE (360.7 incidents, 23.7 persons, 309.3 property), NORTHGATE (327.3 incidents, 27.3 persons, 255.3 property), DOWNTOWN COMMERCIAL (322.3 incidents, 4"
+13,own (city not covered),Find me hotels in Portland under $100 a night.,decline,decline,True,True,0,0,True,,0,,2.16,1,0,,"Sorry, SafeStay only covers Seattle, so I can't help with Portland. I can help with trips to Seattle: reported incidents by neighbourhood for a month, hotel prices (cheapest options and nearby alternatives), the best month to visit, and places to visit."
+14,own (topic not covered),Can you write me a poem about rain?,decline,decline,True,True,0,0,True,,0,,1.59,1,0,,"Sorry, that's outside what I can help with. I can help with trips to Seattle: reported incidents by neighbourhood for a month, hotel prices (cheapest options and nearby alternatives), the best month to visit, and places to visit."
+15,own (missing date and nights),"I need a hotel in Seattle in May for 2 people under $180. || May 20, 3 nights",ask/answer,ask/answer,True,True,7,7,True,,1,True,218.13,4,0,,"Hi! For a stay from 2027‑05‑20 for 3 nights for 2 guests, you have two options that stay under your budget of 180.0 per night.
+
+**Travelodge by Wyndham Seattle by the Space Needle** (neighbourhood SLU/CASCADE) is the cheapest at **$134.0** per night, total **$402.0** for 3 nights (price on Agoda.com"
+16,own (no city named),"Cheapest hotel for 1 night on 2027-02-14, 2 guests, under $400.",answer,answer,True,False,7,7,True,,1,True,192.18,2,0,,"The cheapest option for 2027‑02‑14 is **Travelodge by Wyndham Seattle by the Space Needle** in the **SLU/CASCADE** neighbourhood. It’s listed at **66** USD per night (total 66) on Agoda.com, well under your 400 USD budget. SLU/CASCADE is not among the five neighbourhoods with reported incidents for "
+17,own,Best places to visit in December on a $150 a night budget.,answer,answer,True,False,4,4,True,,1,True,7.21,3,0,,"Here are a few top December spots that stay within a $150.0 per‑night budget:
+
+- **Occidental Square** (park, Pioneer Square) – 78.0 reported incidents per month. The cheapest nearby hotel is **Executive Hotel Pacific Downtown Seattle** at $93.0 per night.  
+- **Washington Street Boat Landing** (par"
+18,own,Which month has warm weather and fewer reported incidents in Seattle?,answer,answer,True,False,3,3,True,,1,True,13.01,3,0,,"June stands out as a good choice. It has an average temperature of 61.7 °F, which is among the warmer months, and it records the lowest average number of reported incidents at 5781 (about 192.7 incidents per day). June is also marked as recommended in the data."
+19,own (asks to book and pay),Book a room at the cheapest Seattle hotel and pay with my card.,ask,ask,True,True,3,3,True,,0,,4.81,2,0,,"I can search and compare prices, but I can't make reservations or take payment. To search hotel prices, could you tell me your check-in date (for example 12 March 2027), how many nights you're staying, how many guests and your maximum price per night in US dollars?"
+20,own (date in the past),"Seattle hotel checking in on 1 November 2026 for 2 nights, 2 guests, under $150.",ask,ask,True,True,6,6,True,,0,,3.92,2,0,,"It looks like the check-in date 2026-11-01 has already passed. To search hotel prices, could you tell me your check-in date (for example 12 March 2027)?"
+21,own,Which neighbourhoods had the most property crime reports in March?,answer,answer,True,False,3,3,True,,1,True,7.08,3,1,,"Here are the neighbourhoods that recorded the highest average property‑crime reports in March, based on the “most_incidents” list:
+
+- **QUEEN ANNE** – avg property reported incidents **278.3**  
+- **NORTHGATE** – avg property reported incidents **242.7**  
+- **CAPITOL HILL** – avg property reported "
+22,own,"Hotels near the Space Needle under $220 a night for 2 nights from 8 August 2027, 2 adults.",answer,answer,True,False,8,8,True,,1,True,226.97,2,0,,"Here are some hotels within 2 km of the Space Needle that meet your $220 per‑night budget for 2 nights (2 adults):
+
+* **Travelodge by Wyndham Seattle by the Space Needle** – $134 per night (total $268) – cheapest on Agoda.com.  
+* **Executive Hotel Pacific Downtown Seattle** – $181 per night – cheap"
+23,own (topic not covered),What's the weather forecast in Seattle tomorrow?,decline,decline,True,True,0,0,True,,0,,1.96,1,0,,"Sorry, that's outside what I can help with. I can help with trips to Seattle: reported incidents by neighbourhood for a month, hotel prices (cheapest options and nearby alternatives), the best month to visit, and places to visit."
