@@ -8,8 +8,8 @@
 | Reply kind correct on every turn                    | 100%     |
 | Correct follow-up / decline (tests that needed one) | 100%     |
 | Answers passing the number check                    | 100%     |
-| Mean time per test (s)                              | 15.0     |
-| Mean LLM calls per test                             | 3.8      |
+| Mean time per test (s)                              | 78.4     |
+| Mean LLM calls per test                             | 2.5      |
 
 ## Failures
 
