@@ -47,7 +47,10 @@ columns `hotel_key, name, neighbourhood, distance_km, cheapest_price, cheapest_s
 Optional for Task 7: `API_COUNTER = {"api_calls": 0}` that `cache.get_json` adds 1 to for every real
 (non-cached) request, exposed in `task5/backend.py`.
 
-## Person 2: Task 8
+## Person 2: Task 8 (DONE: plugged in through task5/person2_adapter.py)
+
+The adapter calls `rank_attractions()` and `rank_neighborhoods()` for any month and budget, with their
+output folder pointed at cache/task8_app/ so outputs/t8_*.csv are never overwritten.
 
 `places(month: int, budget: float = None) -> (top10 DataFrame, top5 DataFrame)`
 
@@ -59,7 +62,10 @@ top5: `rank, neighbourhood, attractions, avg_incidents_month, hotels_in_budget, 
 `all_attractions(month: int) -> DataFrame` all attractions with at least `name, lat, lon`
 (used to find landmarks such as "Pike Place Market" for nearby searches).
 
-## Person 3: Task 6 and shared LLM code
+## Person 3: Task 6 and shared LLM code (Task 6 DONE: task5/task6_adapter.py)
+
+`best_months()` is used unchanged; the adapter only unzips neighbourhood_month.zip into cache/ for it.
+The assistant keeps task5/llm_temp.py because it sends whole message lists (for retries).
 
 `best_months() -> DataFrame` one row per month:
 `month, month_name, avg_temp_f, temp_distance_from_70, avg_incidents, score, rank` (rank 1 = best).

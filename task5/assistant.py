@@ -204,11 +204,12 @@ def _resolve_near(name, hotels, month):
     """Turn 'Pike Place Market' or a hotel name into one of our hotels. Returns (row, where)."""
     key = name.lower()
     names = hotels.name.str.lower()
-    hit = hotels[names.str.contains(re.escape(key)) | names.apply(lambda n: n in key)]
+    hit = hotels[names.str.contains(re.escape(key)) | names.apply(lambda n: len(n) >= 4 and n in key)]
     if not hit.empty:
         return hit.iloc[0], hit.iloc[0]["name"]
-    att = B.all_attractions(month or 1)
-    a = att[att.name.str.lower().str.contains(re.escape(key)) | att.name.str.lower().apply(lambda n: n in key)]
+    att = B.all_attractions(month or 1).dropna(subset=["name"])
+    names = att.name.str.lower()
+    a = att[names.str.contains(re.escape(key)) | names.apply(lambda n: len(n) >= 4 and n in key)]
     if a.empty:
         return None, None
     lat, lon = a.iloc[0].lat, a.iloc[0].lon

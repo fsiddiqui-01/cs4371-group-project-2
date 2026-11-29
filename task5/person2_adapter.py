@@ -111,3 +111,71 @@ def map_hotels(budget):
     meta = _meta(raw.assign(source="cached"))
     meta["dates"] = f"{raw['check_in'].iloc[0]} to {raw['check_out'].iloc[0]}"
     return df, meta
+
+
+# ---------------------------------------------------------------- Task 8 (Person 2)
+# Person 2's Task 8 code ranks attractions and neighbourhoods for one month with a fixed budget
+# (task8_rankings.BUDGET) and saves its tables in outputs/. For the app we call the same
+# functions for any month and budget, but point their output folder at cache/task8_app/ so the
+# submitted outputs/t8_*.csv files are never overwritten.
+import shutil
+from pathlib import Path
+
+import person2.task8_rankings as _rk
+from person2.task8_analysis import run_monthly_analysis
+
+_APP_DIR = Path("cache/task8_app")
+
+ATT_RENAME = {"latitude": "lat", "longitude": "lon", "category": "kind", "neighborhood": "neighbourhood",
+              "avg_monthly_incidents": "avg_incidents_month", "cheapest_nearby_rate": "cheapest_nearby_price",
+              "attraction_score": "score"}
+HOOD_RENAME = {"neighborhood": "neighbourhood", "attraction_count": "attractions",
+               "avg_monthly_incidents": "avg_incidents_month", "budget_hotels": "hotels_in_budget",
+               "median_nightly_rate": "median_price", "neighborhood_score": "score"}
+
+
+def _analysis_file(month):
+    """Person 2's per-month analysis table, built with their code if that month isn't saved yet."""
+    name = f"t8_attractions_{month:02d}_analysis.csv"
+    _APP_DIR.mkdir(parents=True, exist_ok=True)
+    target = _APP_DIR / name
+    if not target.exists():
+        saved = Path("outputs") / name
+        if saved.exists():
+            shutil.copy(saved, target)
+        else:
+            with contextlib.redirect_stdout(io.StringIO()):
+                df = run_monthly_analysis(pd.read_csv("outputs/t8_attractions_raw.csv"),
+                                          pd.read_csv("outputs/t4_hotels.csv"), month)
+            df.to_csv(target, index=False)
+    return target
+
+
+def places(month, budget=None):
+    """Interface version of Person 2's Task 8: (top 10 attractions, top 5 neighbourhoods).
+    Higher score = better (Person 2's scoring rule)."""
+    month = int(month)
+    _analysis_file(month)
+    old = (_rk.OUTPUT_DIR, _rk.BUDGET)
+    try:
+        _rk.OUTPUT_DIR = _APP_DIR
+        if budget:
+            _rk.BUDGET = float(budget)
+        with contextlib.redirect_stdout(io.StringIO()):
+            att = _rk.rank_attractions(month)
+            hoods = _rk.rank_neighborhoods(month, att)
+    finally:
+        _rk.OUTPUT_DIR, _rk.BUDGET = old
+    att = att.rename(columns=ATT_RENAME)
+    top10 = att.head(10)[["rank", "name", "lat", "lon", "kind", "has_wikipedia", "neighbourhood",
+                          "avg_incidents_month", "hotels_within_1km", "cheapest_nearby_hotel",
+                          "cheapest_nearby_price", "score"]]
+    top5 = hoods.rename(columns=HOOD_RENAME).head(5)[["rank", "neighbourhood", "attractions",
+                                                     "avg_incidents_month", "hotels_in_budget",
+                                                     "median_price", "score"]]
+    return top10.reset_index(drop=True), top5.reset_index(drop=True)
+
+
+def all_attractions(month=None):
+    """Every attraction from Person 2's OpenStreetMap list (used to find landmarks by name)."""
+    return pd.read_csv("outputs/t8_attractions_raw.csv").rename(columns=ATT_RENAME)
