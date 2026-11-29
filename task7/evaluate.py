@@ -88,8 +88,14 @@ def run_test(t):
 
 
 def main():
+    # Optional: python3 -m task7.evaluate --ids 24-29   runs only those tests, written to separate files
+    ids, suffix = None, ""
+    if "--ids" in sys.argv:
+        lo, _, hi = sys.argv[sys.argv.index("--ids") + 1].partition("-")
+        ids = set(range(int(lo), int(hi or lo) + 1))
+        suffix = f"_{lo}-{hi or lo}"
     rows = []
-    for t in TESTS:
+    for t in [t for t in TESTS if ids is None or t["id"] in ids]:
         print(f"test {t['id']:>2}: {t['turns'][0][:70]}", flush=True)
         try:
             rows.append(run_test(t))
@@ -99,7 +105,7 @@ def main():
                          "behaviour_correct": False, "final_reply": f"{type(e).__name__}: {e}"})
         print("        ->", rows[-1]["actual_kinds"], "| fields ok:", rows[-1].get("all_fields_match"))
     df = pd.DataFrame(rows)
-    df.to_csv(ROOT / "t7_evaluation.csv", index=False)
+    df.to_csv(ROOT / f"t7_evaluation{suffix}.csv", index=False)
 
     fu = df[df.follow_up_or_decline_expected.fillna(False).astype(bool)]
     with_answers = df[df.answers.fillna(0) > 0]
@@ -111,16 +117,16 @@ def main():
         ("Reply kind correct on every turn", f"{df.behaviour_correct.mean():.0%}"),
         ("Correct follow-up / decline (tests that needed one)", f"{fu.behaviour_correct.mean():.0%}" if len(fu) else "n/a"),
         ("Answers passing the number check",
-         f"{with_answers.number_check_passed.fillna(False).astype(bool).mean():.0%}" if len(with_answers) else "n/a"),
+         f"{with_answers.number_check_passed.astype('boolean').fillna(False).astype(bool).mean():.0%}" if len(with_answers) else "n/a"),
         ("Mean time per test (s)", f"{df.seconds.mean():.1f}"),
         ("Mean LLM calls per test", f"{df.llm_calls.mean():.1f}"),
     ], columns=["Measure", "Result"])
     md = ("# Task 7 results\n\n" + summary.to_markdown(index=False) + "\n\n## Failures\n\n" +
           (df[~df.behaviour_correct | ~df.all_fields_match.fillna(False).astype(bool)]
            [["id", "request", "expected_kinds", "actual_kinds", "field_mismatches"]].to_markdown(index=False)))
-    (Path(__file__).parent / "t7_results.md").write_text(md + "\n")
+    (Path(__file__).parent / f"t7_results{suffix}.md").write_text(md + "\n")
     print("\n" + summary.to_string(index=False))
-    print("\nWrote t7_evaluation.csv and task7/t7_results.md")
+    print(f"\nWrote t7_evaluation{suffix}.csv and task7/t7_results{suffix}.md")
 
 
 if __name__ == "__main__":
