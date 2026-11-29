@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-11-28T23:26:54.060130+00:00",
+  "provider": "groq",
+  "results": [
+    {
+      "month": 7,
+      "month_name": "July",
+      "attractions": {
+        "section": "July attractions",
+        "passed": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "passed": true,
+            "unsupported": []
+          }
+        ]
+      },
+      "neighborhoods": {
+        "section": "July neighborhoods",
+        "passed": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "passed": true,
+            "unsupported": []
+          }
+        ]
+      },
+      "report": "outputs/t8_summary_07.md"
+    },
+    {
+      "month": 12,
+      "month_name": "December",
+      "attractions": {
+        "section": "December attractions",
+        "passed": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "passed": true,
+            "unsupported": []
+          }
+        ]
+      },
+      "neighborhoods": {
+        "section": "December neighborhoods",
+        "passed": true,
+        "attempts": [
+          {
+            "attempt": 1,
+            "passed": true,
+            "unsupported": []
+          }
+        ]
+      },
+      "report": "outputs/t8_summary_12.md"
+    }
+  ]
+}
