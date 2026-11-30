@@ -5,7 +5,7 @@ Anything not delivered yet comes from task5/stubs.py (placeholder data). When a 
 their real function, change only the matching line below and remove its name from STUBBED.
 """
 # Person 1 (Task 2). Real one, once wrapped as a function:  from task2.task2 import outlook
-from task5.stubs import outlook
+from task5.task2_adapter import outlook
 
 # Person 2 (Task 4): REAL, through a small adapter that renames their columns.
 from task5.person2_adapter import search_hotels, nearby, all_hotels, map_hotels
@@ -22,4 +22,4 @@ from task5.task6_adapter import best_months
 from task5.llm_temp import chat, parse_json, numbers_ok, COUNTER
 
 # Which parts are still placeholders (shown as a warning in the app).
-STUBBED = ["outlook (Task 2)"]
+STUBBED = []
