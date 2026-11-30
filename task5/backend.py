@@ -4,7 +4,7 @@ The ONE place where the app gets teammates' functions.
 Anything not delivered yet comes from task5/stubs.py (placeholder data). When a teammate pushes
 their real function, change only the matching line below and remove its name from STUBBED.
 """
-# Person 1 (Task 2). Real one, once wrapped as a function:  from task2.task2 import outlook
+# Person 1 (Task 2): REAL. The adapter only points task2.py at the unzipped Task 1 table.
 from task5.task2_adapter import outlook
 
 # Person 2 (Task 4): REAL, through a small adapter that renames their columns.

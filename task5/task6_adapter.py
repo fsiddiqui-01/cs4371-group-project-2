@@ -14,11 +14,16 @@ ROOT = Path(__file__).resolve().parent.parent
 PARQUET = ROOT / "cache" / "task6_app" / "neighbourhood_month.parquet"
 
 
-def best_months():
-    root_copy = ROOT / "neighbourhood_month.parquet"          # Person 1's local output, if present
+def parquet_path():
+    """The Task 1 table: Person 1's local copy if present, else unzipped once into cache/."""
+    root_copy = ROOT / "neighbourhood_month.parquet"
     if root_copy.exists():
-        return _best_months(parquet_path=root_copy)
+        return root_copy
     if not PARQUET.exists():
         with zipfile.ZipFile(ROOT / "neighbourhood_month.zip") as z:
             z.extractall(PARQUET.parent)
-    return _best_months(parquet_path=PARQUET)
+    return PARQUET
+
+
+def best_months():
+    return _best_months(parquet_path=parquet_path())
