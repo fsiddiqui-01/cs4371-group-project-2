@@ -5,6 +5,7 @@ SafeStay Seattle: the Task 5 web app.   Run:  streamlit run app.py
 import calendar
 from pathlib import Path
 import pandas as pd
+import pydeck as pdk
 import streamlit as st
 
 from task5 import assistant as A
@@ -97,9 +98,25 @@ with st.sidebar:
         st.rerun()
     st.session_state.state["live"] = st.toggle("Live hotel prices (up to 20 hotels)", value=False,
                                                help="Off = use cached prices, labelled with their age.")
-    st.subheader("Details collected so far")
+    # What the assistant remembers from this conversation (only the details already given).
+    st.subheader("Your trip so far")
     c = st.session_state.state["collected"]
-    st.json({"intent": st.session_state.state["intent"], **{k: v for k, v in c.items()}}, expanded=False)
+    kinds = {"outlook": "Reported incidents by area", "hotels": "Hotel search", "nearby": "Hotels near a place",
+             "best_month": "Best month to visit", "places": "Places to visit"}
+    shown = [("Looking for", kinds.get(st.session_state.state["intent"])),
+             ("City", c.get("city")),
+             ("Check-in", pd.to_datetime(c["check_in"]).strftime("%-d %b %Y") if c.get("check_in") else None),
+             ("Nights", c.get("nights")),
+             ("Guests", c.get("guests")),
+             ("Budget", f"${c['max_price_per_night']:,.0f} a night" if c.get("max_price_per_night") else None),
+             ("Month", calendar.month_name[c["month"]] if c.get("month") else None),
+             ("Near", c.get("near")),
+             ("Wishes", ", ".join(c.get("preferences") or []) or None)]
+    shown = [(k, v) for k, v in shown if v]
+    if shown:
+        st.markdown(md("\n".join(f"- **{k}:** {v}" for k, v in shown)))
+    else:
+        st.caption("Nothing yet. Ask a question in the Chat tab.")
     if B.STUBBED:
         st.warning("Placeholder data still in use for: " + ", ".join(B.STUBBED))
 
@@ -136,29 +153,71 @@ with chat_tab:
         st.rerun()                           # redraw so the sidebar shows the updated fields
 
 # map page
+OSM_CREDIT = "© OpenStreetMap contributors (BBBike Seattle extract)"
+
+
+def _pretty_date(iso):
+    d = pd.to_datetime(iso)
+    return f"{d.day} {d.strftime('%B %Y')}"
+
+
 with map_tab:
     col1, col2 = st.columns(2)
     month = col1.selectbox("Month", list(range(1, 13)), index=6, format_func=lambda m: calendar.month_name[m])
     budget = col2.number_input("Max price per night (USD)", min_value=50, max_value=1000, value=200, step=10)
+    month_name = calendar.month_name[month]
 
     with st.spinner("Loading hotels and places…"):
         hotels, meta = B.map_hotels(budget)          # saved Task 4 prices: no API calls on every click
         top10, top5 = B.places(month, budget)
 
-    in_budget = hotels[hotels.within_budget]
-    pts = pd.concat([
-        pd.DataFrame({"lat": in_budget.lat, "lon": in_budget.lon, "color": "#2E5E82", "size": 40}),
-        pd.DataFrame({"lat": top10.lat, "lon": top10.lon, "color": "#C08A3E", "size": 70}),
-    ])
-    st.map(pts, latitude="lat", longitude="lon", color="color", size="size")
-    st.caption(f":blue[●] {len(in_budget)} hotels within \\${budget} a night (saved prices for {meta['dates']})  ·  "
-               f":orange[●] top 10 places to visit in {calendar.month_name[month]}  ·  Map data © OpenStreetMap contributors")
+    # The map's hotel prices come from one saved search, not from the chosen month (labelled in the caption).
+    start_d, _, end_d = meta["dates"].partition(" to ")
+    price_dates = f"{_pretty_date(start_d)} to {_pretty_date(end_d)}" if end_d else meta["dates"]
+    # Fix 1: hover tooltips, so each dot can be identified (pydeck instead of st.map).
+    in_budget = hotels[hotels.within_budget].copy()
+    in_budget["label"] = in_budget["name"]
+    in_budget["detail"] = [f"${p:,.0f} a night (reference rate) · {n.title()}"
+                           for p, n in zip(in_budget.cheapest_price, in_budget.neighbourhood.fillna(""))]
+    places_pts = top10.copy()
+    places_pts["label"] = [f"#{r} {n}" for r, n in zip(places_pts["rank"], places_pts["name"])]
+    places_pts["detail"] = [f"{str(k).title()} · {str(n).title()}"
+                            for k, n in zip(places_pts["kind"], places_pts["neighbourhood"].fillna(""))]
+    layers = [
+        pdk.Layer("ScatterplotLayer", data=in_budget[["lat", "lon", "label", "detail"]],
+                  get_position="[lon, lat]", get_fill_color=[46, 94, 130, 210], get_radius=60,
+                  radius_min_pixels=5, pickable=True),
+        pdk.Layer("ScatterplotLayer", data=places_pts[["lat", "lon", "label", "detail"]],
+                  get_position="[lon, lat]", get_fill_color=[192, 138, 62, 230], get_radius=80,
+                  radius_min_pixels=7, pickable=True),
+    ]
+    view = pdk.ViewState(latitude=47.615, longitude=-122.335, zoom=11.5)
+    st.pydeck_chart(pdk.Deck(layers=layers, initial_view_state=view, map_provider="carto", map_style="light",
+                             tooltip={"html": "<b>{label}</b><br/>{detail}"}))
+    st.caption(md(f":blue[●] {len(in_budget)} hotels at or under ${budget} a night (reference rates from {price_dates})  ·  "
+                  f":orange[●] top 10 places to visit in {month_name}  ·  Hover over a dot for details  ·  Map data {OSM_CREDIT}"))
 
-    st.subheader(f"Top 10 places to visit in {calendar.month_name[month]}")
-    st.dataframe(top10.drop(columns=["lat", "lon"]), hide_index=True, width="stretch")
+    st.subheader(f"Top 10 places to visit in {month_name}")
+    st.dataframe(top10.drop(columns=["lat", "lon"]).rename(columns={
+                     "hotels_within_1km": "hotels within 1 km (any price)",
+                     "cheapest_nearby_hotel": "cheapest hotel within 1 km",
+                     "cheapest_nearby_price": "its reference rate (USD)"}),
+                 hide_index=True, width="stretch")
+    # Fix 3: say what the nearby-hotel columns count.
+    st.caption(md("**Hotels within 1 km** counts every hotel within 1 km of the place, whatever its price; it is not "
+                  "limited to your budget. The cheapest nearby hotel and its rate come from the same saved "
+                  f"reference prices ({price_dates})."))
+
     st.subheader("Top 5 neighbourhoods")
     st.dataframe(top5, hide_index=True, width="stretch")
+    # Fix 5: the score is a recommendation match, not a safety score.
+    st.caption(md("**Score** (out of 100) shows how well a neighbourhood matches our weighted recommendation "
+                  "criteria: attractions 30%, fewer reported incidents 25%, hotels within your budget 25% and a "
+                  "lower median hotel price 20%. A higher score means a stronger match, **not** that a "
+                  "neighbourhood is safer."))
+
+    # Fix 4: the attractions came from a BBBike extract of OpenStreetMap.
     st.caption("**Sources:** " + md(
-        f"Attractions: © OpenStreetMap contributors (Overpass API). "
+        f"Attractions: {OSM_CREDIT}. "
         f"Reported incidents: Seattle Police Department, data.seattle.gov, 2022-2024 (Tasks 1-2). "
         f"{A._price_source(meta)}"))
