@@ -1,0 +1,16 @@
+# SafeStay look: cream to match the logo, ocean blue text and buttons, gold details
+[theme]
+base = "light"
+primaryColor = "#2E5E82"
+backgroundColor = "#F6F1EA"
+secondaryBackgroundColor = "#EDE6E0"
+textColor = "#24435B"
+font = "sans-serif"
+headingFont = "serif"
+baseRadius = "large"
+borderColor = "#E2D6C6"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#EDE6E0"
+secondaryBackgroundColor = "#FFFDF9"
