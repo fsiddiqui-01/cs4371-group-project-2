@@ -116,14 +116,9 @@ with map_tab:
         hotels, meta = B.map_hotels(budget)          # saved Task 4 prices: no API calls on every click
         top10, top5 = B.places(month, budget)
 
-    # Fix 2: the map's hotel prices come from one saved search, not from the chosen month.
+    # The map's hotel prices come from one saved search, not from the chosen month (labelled in the caption).
     start_d, _, end_d = meta["dates"].partition(" to ")
     price_dates = f"{_pretty_date(start_d)} to {_pretty_date(end_d)}" if end_d else meta["dates"]
-    st.info(md(f"**Hotel prices on this map are reference rates** from one saved search for {price_dates}, "
-               f"**not quotes for {month_name}.** The month you choose changes the reported-incident data and "
-               f"the attraction and neighbourhood rankings, not the hotel-price dates. "
-               f"For prices on your own dates, ask in the Chat tab."))
-
     # Fix 1: hover tooltips, so each dot can be identified (pydeck instead of st.map).
     in_budget = hotels[hotels.within_budget].copy()
     in_budget["label"] = in_budget["name"]
@@ -144,7 +139,7 @@ with map_tab:
     view = pdk.ViewState(latitude=47.615, longitude=-122.335, zoom=11.5)
     st.pydeck_chart(pdk.Deck(layers=layers, initial_view_state=view, map_provider="carto", map_style="light",
                              tooltip={"html": "<b>{label}</b><br/>{detail}"}))
-    st.caption(md(f"🔵 {len(in_budget)} hotels at or under ${budget} a night (reference rates)  ·  "
+    st.caption(md(f"🔵 {len(in_budget)} hotels at or under ${budget} a night (reference rates from {price_dates})  ·  "
                   f"🔴 top 10 places to visit in {month_name}  ·  Hover over a dot for details  ·  Map data {OSM_CREDIT}"))
 
     st.subheader(f"Top 10 places to visit in {month_name}")
