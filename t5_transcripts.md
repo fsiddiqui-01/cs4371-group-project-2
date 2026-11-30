@@ -1,13 +1,13 @@
 # Task 5 transcripts
 
-Recorded 2026-11-29 02:58 with the SafeStay assistant (main LLM: openai/gpt-oss-120b on Groq).
+Recorded 2026-11-30 11:47 with the SafeStay assistant (main LLM: openai/gpt-oss-120b on Groq).
 
 
 ## Hotel search with a budget
 
 **User:** I'm going to Seattle for three nights from 10 July 2027 with a budget of $180 a night, 2 guests. Which areas had more reported incidents in July, and what is the cheapest hotel in a calmer area?
 
-**Assistant** _(answer; number check: True; 2 LLM calls; 230.29 s)_: In July the neighbourhoods with the highest average reported incidents were:
+**Assistant** _(answer; number check: True; 1 LLM calls; 2.49 s)_: In July the neighbourhoods with the highest average reported incidents were:
 
 - CAPITOL HILL – 472.3  
 - DOWNTOWN COMMERCIAL – 397.7  
@@ -33,7 +33,7 @@ _Neighbourhoods with the most reported incidents in July (monthly average 2022-2
 | NORTHGATE           |           328.7 |
 | SLU/CASCADE         |           306.7 |
 
-Sources: Hotel prices: live, retrieved 2026-11-29 08:58 UTC (0.1 hours old). Hotel prices: Xotelo API (Task 4, Person 2). · Reported incidents: Seattle Police Department, data.seattle.gov, 2022-2024, processed with Spark (Tasks 1-2). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code. · Placeholder data still used for: outlook (Task 2).
+Sources: Hotel prices: cached, retrieved 2026-11-29 08:58 UTC (32.8 hours old). Hotel prices: Xotelo API (Task 4, Person 2). · Reported incidents: Seattle Police Department, data.seattle.gov, 2022-2024, processed with Spark (Tasks 1-2). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code.
 
 <details><summary>Fields after this turn</summary>
 
@@ -46,7 +46,7 @@ Sources: Hotel prices: live, retrieved 2026-11-29 08:58 UTC (0.1 hours old). Hot
 
 **User:** Book me something nice in Seattle.
 
-**Assistant** _(ask; number check: None; 1 LLM calls; 1.7 s)_: I can search and compare prices, but I can't make reservations or take payment. To search hotel prices, could you tell me your check-in date (for example 12 March 2027), how many nights you're staying, how many guests and your maximum price per night in US dollars?
+**Assistant** _(ask; number check: None; 1 LLM calls; 1.76 s)_: I can search and compare prices, but I can't make reservations or take payment. To search hotel prices, could you tell me your check-in date (for example 12 March 2027), how many nights you're staying, how many guests and your maximum price per night in US dollars?
 
 <details><summary>Fields after this turn</summary>
 
@@ -56,7 +56,7 @@ Sources: Hotel prices: live, retrieved 2026-11-29 08:58 UTC (0.1 hours old). Hot
 
 **User:** Checking in 10 April 2027 for 2 nights, just me, max $200 a night.
 
-**Assistant** _(answer; number check: True; 2 LLM calls; 4.88 s)_: Here are a few options that fit your $200‑per‑night budget for a 2‑night stay starting 2027‑04‑10:
+**Assistant** _(answer; number check: True; 1 LLM calls; 2.25 s)_: Here are a few options that fit your $200‑per‑night budget for a 2‑night stay starting 2027‑04‑10:
 
 * **Hotel Hotel** – in Fremont, $77 per night (total $154) on Vio.com.  
 * **Coast Seattle Downtown Hotel By APA** – in DOWNTOWN COMMERCIAL, $102 per night (total $204) on Agoda.com.  
@@ -89,7 +89,7 @@ _Neighbourhoods with the most reported incidents in April (monthly average 2022-
 | NORTHGATE           |           283   |
 | ROOSEVELT/RAVENNA   |           259   |
 
-Sources: Hotel prices: cached, retrieved 2026-11-29 07:23 UTC (1.7 hours old). Hotel prices: Xotelo API (Task 4, Person 2). · Reported incidents: Seattle Police Department, data.seattle.gov, 2022-2024, processed with Spark (Tasks 1-2). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code. · Placeholder data still used for: outlook (Task 2).
+Sources: Hotel prices: cached, retrieved 2026-11-29 07:23 UTC (34.4 hours old). Hotel prices: Xotelo API (Task 4, Person 2). · Reported incidents: Seattle Police Department, data.seattle.gov, 2022-2024, processed with Spark (Tasks 1-2). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code.
 
 <details><summary>Fields after this turn</summary>
 
@@ -102,7 +102,7 @@ Sources: Hotel prices: cached, retrieved 2026-11-29 07:23 UTC (1.7 hours old). H
 
 **User:** What's the safest hotel in Miami?
 
-**Assistant** _(decline; number check: None; 1 LLM calls; 1.7 s)_: Sorry, SafeStay only covers Seattle, so I can't help with Miami. I can help with trips to Seattle: reported incidents by neighbourhood for a month, hotel prices (cheapest options and nearby alternatives), the best month to visit, and places to visit.
+**Assistant** _(decline; number check: None; 1 LLM calls; 1.86 s)_: Sorry, SafeStay only covers Seattle, so I can't help with Miami. I can help with trips to Seattle: reported incidents by neighbourhood for a month, hotel prices (cheapest options and nearby alternatives), the best month to visit, and places to visit.
 
 <details><summary>Fields after this turn</summary>
 
@@ -115,7 +115,7 @@ Sources: Hotel prices: cached, retrieved 2026-11-29 07:23 UTC (1.7 hours old). H
 
 **User:** When is the best month to visit Seattle?
 
-**Assistant** _(answer; number check: True; 1 LLM calls; 1.74 s)_: The top‑ranked month to visit Seattle is **June** (rank 1). It enjoys an average temperature of **61.7 °F**, sees about **5781.0 reported incidents** (≈**192.7** per day), and is marked as **recommended**. This makes June the best‑scoring month in the data. Enjoy your trip!
+**Assistant** _(answer; number check: True; 1 LLM calls; 2.25 s)_: The top‑ranked month to visit Seattle is **June** (rank 1). It enjoys an average temperature of **61.7 °F**, sees about **5781.0 reported incidents** (≈**192.7** per day), and is marked as **recommended**. This makes June the best‑scoring month in the data. Enjoy your trip!
 
 _Best months to visit (lower score is better)_
 
@@ -132,7 +132,7 @@ _Best months to visit (lower score is better)_
 |      9 |      12 | December     |         42   |         155 |              28   |            5815 |                   187.6 |        1     |            0     |   0.7   | False         |
 |     10 |      11 | November     |         45.4 |         150 |              24.6 |            5941 |                   198   |        0.867 |            0.502 |   0.758 | False         |
 
-Sources: Temperatures: city_temperature.csv, Seattle 2020-2024 (Homework 2/4). · Reported incidents: Seattle Police Department, data.seattle.gov, 2022-2024, processed with Spark (Tasks 1-2). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code. · Placeholder data still used for: outlook (Task 2).
+Sources: Temperatures: city_temperature.csv, Seattle 2020-2024 (Homework 2/4). · Reported incidents: Seattle Police Department, data.seattle.gov, 2022-2024, processed with Spark (Tasks 1-2). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code.
 
 <details><summary>Fields after this turn</summary>
 
@@ -145,7 +145,7 @@ Sources: Temperatures: city_temperature.csv, Seattle 2020-2024 (Homework 2/4). �
 
 **User:** Which neighbourhood is best to stay in for museums, under $200 a night?
 
-**Assistant** _(ask; number check: None; 1 LLM calls; 1.83 s)_: To recommend places and neighbourhoods, could you tell me which month you're interested in?
+**Assistant** _(ask; number check: None; 1 LLM calls; 2.15 s)_: To recommend places and neighbourhoods, could you tell me which month you're interested in?
 
 <details><summary>Fields after this turn</summary>
 
@@ -155,7 +155,7 @@ Sources: Temperatures: city_temperature.csv, Seattle 2020-2024 (Homework 2/4). �
 
 **User:** August
 
-**Assistant** _(answer; number check: True; 1 LLM calls; 2.05 s)_: For museum lovers in August, the SLU/CASCADE neighbourhood stands out. It’s home to several museums—including the Museum of History and Industry, the Center for Wooden Boats and the Northwest Seaport—and offers a median hotel price of 127.0 USD, well under your 200 USD per‑night budget. The area has 18 hotels in budget and a score of 74.11. Reported incidents in the neighbourhood average 286.67 per month. This combination of museum access, affordable lodging and a solid score makes SLU/CASCADE a great choice for your stay.
+**Assistant** _(answer; number check: True; 1 LLM calls; 2.02 s)_: For museum lovers in August, the SLU/CASCADE neighbourhood stands out. It’s home to several museums—including the Museum of History and Industry, the Center for Wooden Boats and the Northwest Seaport—and offers a median hotel price of 127.0 USD, well under your 200 USD per‑night budget. The area has 18 hotels in budget and a score of 74.11. Reported incidents in the neighbourhood average 286.67 per month. This combination of museum access, affordable lodging and a solid score makes SLU/CASCADE a great choice for your stay.
 
 _Top places to visit in August_
 
@@ -182,7 +182,7 @@ _Top neighbourhoods_
 |      4 | QUEEN ANNE          |            36 |                346.67 |                  5 |            131 |   55.9  |
 |      5 | UNIVERSITY          |            22 |                257.33 |                  2 |            127 |   52.71 |
 
-Sources: Attractions: © OpenStreetMap contributors (Overpass API). · Reported incidents: Seattle Police Department, data.seattle.gov, 2022-2024, processed with Spark (Tasks 1-2). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code. · Placeholder data still used for: outlook (Task 2).
+Sources: Attractions: © OpenStreetMap contributors (Overpass API). · Reported incidents: Seattle Police Department, data.seattle.gov, 2022-2024, processed with Spark (Tasks 1-2). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code.
 
 <details><summary>Fields after this turn</summary>
 
@@ -195,7 +195,7 @@ Sources: Attractions: © OpenStreetMap contributors (Overpass API). · Reported 
 
 **User:** Hotels near the Space Needle under $220 a night for 2 nights from 8 August 2027, 2 adults.
 
-**Assistant** _(answer; number check: True; 1 LLM calls; 1.9 s)_: Here are some hotels within 2 km of the Space Needle that meet your $220 per‑night budget for 2 nights (2 adults):
+**Assistant** _(answer; number check: True; 1 LLM calls; 2.25 s)_: Here are some hotels within 2 km of the Space Needle that meet your $220 per‑night budget for 2 nights (2 adults):
 
 * **Travelodge by Wyndham Seattle by the Space Needle** – $134 per night (total $268) – cheapest on Agoda.com.  
 * **Executive Hotel Pacific Downtown Seattle** – $181 per night – cheapest on Agoda.com.  
@@ -220,7 +220,7 @@ _Hotels within 2 km of Travelodge by Wyndham Seattle by the Space Needle (cheape
 | La Quinta Inn & Suites by Wyndham Seattle Downtown | SLU/CASCADE         |         0.453 |              237 | Agoda.com       | False           |
 | Staypineapple, The Maxwell Hotel, Seattle Center   | QUEEN ANNE          |         0.734 |              239 | Trip.com        | False           |
 
-Sources: Hotel prices: cached, retrieved 2026-11-29 07:42 UTC (1.3 hours old). Hotel prices: Xotelo API (Task 4, Person 2). · Distances: haversine formula (Task 4). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code. · Placeholder data still used for: outlook (Task 2).
+Sources: Hotel prices: cached, retrieved 2026-11-29 07:42 UTC (34.1 hours old). Hotel prices: Xotelo API (Task 4, Person 2). · Distances: haversine formula (Task 4). · Answer written by openai/gpt-oss-120b on Groq from these tables only and number-checked in code.
 
 <details><summary>Fields after this turn</summary>
 
