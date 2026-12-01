@@ -93,7 +93,7 @@ def find_neighborhood(latitude, longitude, geojson):
 
 def load_neighborhoods():
     path = Path(
-        "cache/person2/seattle_neighborhoods.geojson"
+        "static_data/seattle_neighborhoods.geojson"
     )
     return json.loads(
         path.read_text(encoding="utf-8")

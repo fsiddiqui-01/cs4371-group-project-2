@@ -1,0 +1,618 @@
+osm_type,osm_id,name,latitude,longitude,category,wikipedia,wikidata,has_wikipedia,neighborhood,hotels_within_1km,cheapest_nearby_hotel,cheapest_nearby_hotel_key,cheapest_nearby_rate,avg_monthly_incidents,years_available,complete_history
+node,12160551432,Air Force One,47.5197808,-122.2999215,attraction,,,False,,0,,,,,,
+node,12197541351,Apollo Command Module 007A,47.5181945,-122.2961596,attraction,,,False,,0,,,,,,
+way,234810726,Argosy Cruises,47.6050749,-122.34035157000001,attraction,,,False,DOWNTOWN COMMERCIAL,24,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+way,486896126,Argosy Cruises - Lake Union,47.62873278,-122.33951166,attraction,,,False,QUEEN ANNE,9,citizenM Seattle South Lake,g60878-d15236226,90.0,343.67,3.0,True
+way,201065241,Arthur Foss,47.62819296315789,-122.33685712631579,attraction,en:Arthur Foss,Q2865102,True,SLU/CASCADE,8,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+node,3006173065,Beneath the Streets,47.6027458,-122.3341239,attraction,,,False,DOWNTOWN COMMERCIAL,16,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+way,330293938,Discovery,47.628123826666666,-122.33638781333335,attraction,,,False,SLU/CASCADE,8,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+way,328507173,Duwamish,47.6281837047619,-122.33652874761906,attraction,en:Duwamish (fireboat),Q5317641,True,SLU/CASCADE,8,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+node,3413278212,Fish Ladder Viewing Room,47.6646617,-122.3974596,attraction,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+node,11784678014,Frankie Feetsplinter,47.6684912,-122.3925797,attraction,,,False,BALLARD SOUTH,0,,,,239.67,3.0,True
+node,12197541356,Gemini Capsule,47.5181676,-122.2963821,attraction,,,False,,0,,,,,,
+way,1205283469,Harbour Cruise,47.60637,-122.34462615,attraction,,,False,DOWNTOWN COMMERCIAL,22,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+node,6482263651,Harry Partch Instrumentarium,47.6575329,-122.305622,attraction,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,292961531,Hiram M. Chittenden Locks,47.66628002467533,-122.39668677402598,attraction,,,False,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,53788275,Historic Carousel,47.67019440666666,-122.35205848666666,attraction,,,False,PHINNEY RIDGE,0,,,,35.0,3.0,True
+way,35352476,International Fountain,47.622510214705876,-122.35201210294117,attraction,,Q23132549,True,QUEEN ANNE,8,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,343.67,3.0,True
+way,56176615,Japanese Garden,47.62970577,-122.29692377,attraction,en:Seattle Japanese Garden,Q7442119,True,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+node,12197541342,LEM,47.5180801,-122.2961157,attraction,,,False,,0,,,,,,
+node,356549619,Leif Erikson Statue,47.6798526,-122.4059481,attraction,,Q118290248,True,BALLARD NORTH,0,,,,112.67,3.0,True
+node,9464767924,Lockheed 1049G Super Constellation,47.5187128,-122.2960379,attraction,,,False,,0,,,,,,
+way,1470160602,Lockheed SR-71 Blackbird,47.517815202631574,-122.29641212894737,attraction,,,False,,0,,,,,,
+way,201065094,Lotus,47.628127,-122.3362666,attraction,,Q11707795,True,SLU/CASCADE,7,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+way,237316121,MV Skansonia,47.65276877272727,-122.32627259090908,attraction,,,False,WALLINGFORD,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,94.33,3.0,True
+node,9464767925,McDonnell Douglas F/A-18A Hornet,47.5173166,-122.2965004,attraction,,,False,,0,,,,,,
+way,1470376109,Midnight Express,47.52019096470589,-122.3016582627451,attraction,,,False,,0,,,,,,
+way,363400641,Pike Place Market,47.60988923,-122.34279977333334,attraction,en:Pike Place Market,Q1373418,True,DOWNTOWN COMMERCIAL,30,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+way,52781879,Pioneer Square,47.601940376923075,-122.33391562307693,attraction,,,False,DOWNTOWN COMMERCIAL,14,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+way,52782041,Pioneer Square Pergola,47.60185177142857,-122.33394028571429,attraction,en:Pioneer Square pergola,Q61750565,True,DOWNTOWN COMMERCIAL,14,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+node,4217400413,Public Market Clock,47.6085383,-122.3406591,attraction,,,False,DOWNTOWN COMMERCIAL,33,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+node,8674576761,Reading Room,47.6558195,-122.3084839,attraction,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+node,12197541348,Resurs-500 Descent Module,47.5182135,-122.2964438,attraction,,,False,,0,,,,,,
+node,4217428597,Sanitary Market Building,47.6095107,-122.3409804,attraction,,,False,DOWNTOWN COMMERCIAL,34,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+way,4755066,Seattle Center,47.62226647419355,-122.3518057032258,attraction,en:Seattle Center,Q3044487,True,QUEEN ANNE,9,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,343.67,3.0,True
+way,432313075,Seattle Glassblowing Studio,47.615590014285715,-122.34295392857143,attraction,,,False,SLU/CASCADE,30,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+node,1809238334,Seattle Great Wheel,47.6061669,-122.3424999,attraction,en:Seattle Great Wheel,Q7442108,True,DOWNTOWN COMMERCIAL,26,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+way,1582075567,Seattle Great Wheel,47.60615034285714,-122.3425734,attraction,en:Seattle Great Wheel,,True,DOWNTOWN COMMERCIAL,25,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+node,4118274014,Sky View Observatory,47.6045392,-122.3308714,attraction,,,False,DOWNTOWN COMMERCIAL,20,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+node,4802016942,Smith Tower Observatory,47.6020211,-122.331868,attraction,,,False,DOWNTOWN COMMERCIAL,15,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+way,12903132,Space Needle,47.62050031875,-122.34929754375,attraction,en:Space Needle,Q5317,True,QUEEN ANNE,16,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,343.67,3.0,True
+node,12197541339,Sputnik 1 (engineering model),47.5182671,-122.2964992,attraction,,,False,,0,,,,,,
+way,201065097,Swiftsure (LV-83),47.62819112857143,-122.33667655238094,attraction,en:United States lightship Swiftsure (LV-83),Q7656131,True,SLU/CASCADE,8,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+way,396606870,The Carousel,47.606174325,-122.341899475,attraction,,,False,DOWNTOWN COMMERCIAL,27,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+node,8403581149,The Ravenna Troll Booth,47.6705809,-122.3095815,attraction,,,False,UNIVERSITY,0,,,,247.33,3.0,True
+way,37056442,The Seattle Public Library - Central Library,47.6067107,-122.33265927692308,attraction,en:Seattle Central Library,Q2531939,True,DOWNTOWN COMMERCIAL,29,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+node,4428337793,Three Brick Monoliths,47.6562224,-122.309832,attraction,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+node,8156900401,Twilight,47.6278218,-122.3364,attraction,,,False,SLU/CASCADE,8,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+node,825301150,Underground Tour,47.6023507,-122.333723,attraction,,,False,DOWNTOWN COMMERCIAL,15,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+way,201065242,Virginia V,47.62821093809524,-122.3370164047619,attraction,en:Virginia V,Q7934642,True,SLU/CASCADE,8,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+node,4622534789,Wings over Washington,47.6061547,-122.34216,attraction,,,False,DOWNTOWN COMMERCIAL,27,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+node,12160621098,Wright Flyer,47.518137,-122.2965786,attraction,,,False,,0,,,,,,
+node,937416412,A/NT Gallery,47.6227643,-122.352986,gallery,,,False,QUEEN ANNE,8,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,343.67,3.0,True
+node,2383893059,AMcE Creative Arts,47.6247952,-122.3071318,gallery,,,False,MILLER PARK,0,,,,30.67,3.0,True
+node,2351712305,AXIS Pioneer Square,47.5997478,-122.3339713,gallery,,,False,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,2404231197,Actual,47.6109217,-122.3355117,gallery,,,False,DOWNTOWN COMMERCIAL,34,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+node,2351711797,Antipode Gallery,47.5999358,-122.3338924,gallery,,,False,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,2397460936,Brooke Westlund Studio and Gallery,47.6088289,-122.341386,gallery,,,False,DOWNTOWN COMMERCIAL,33,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+node,12682464831,Catalyst Fine Art,47.7328288,-122.2572842,gallery,,,False,,0,,,,,,
+node,2327723393,Common Area Maintenance,47.6129014,-122.3440538,gallery,,,False,BELLTOWN,29,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,141.33,3.0,True
+node,2327614692,Common Objects,47.6152339,-122.3499757,gallery,,,False,BELLTOWN,21,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,141.33,3.0,True
+node,2400858994,Crane Gallery,47.6258332,-122.3583808,gallery,,,False,QUEEN ANNE,4,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,448891735,Fogue Studios and Gallery,47.55279784,-122.32086311999998,gallery,,,False,GEORGETOWN,0,,,,81.0,3.0,True
+node,2350548356,Gallery B612,47.5854742,-122.334488,gallery,,,False,SODO,1,,,,117.33,3.0,True
+node,2351723987,Gallery Erato,47.5996714,-122.3343866,gallery,,,False,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,2351695724,Gallery No. 85,47.6016147,-122.3349807,gallery,,,False,PIONEER SQUARE,14,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,2351712431,Gray Sky,47.5994408,-122.333962,gallery,,,False,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,2420103609,Greenwood Arts Collective,47.6916588,-122.3555465,gallery,,,False,GREENWOOD,0,,,,117.0,3.0,True
+node,13768625383,Hiba Jameel,47.6003469,-122.3353807,gallery,,,False,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,2351730662,Howell Pells Gallery,47.5964522,-122.33394,gallery,,,False,PIONEER SQUARE,6,citizenM Seattle Pioneer Square,g60878-d24053104,157.0,77.33,3.0,True
+node,11555403814,Koplin Del Rio Gallery,47.5482745,-122.3162803,gallery,,,False,GEORGETOWN,0,,,,81.0,3.0,True
+node,2404269534,Michael Birawer Gallery,47.6047887,-122.336573,gallery,,,False,DOWNTOWN COMMERCIAL,25,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+node,5695306873,Mount Baker Center For The Arts,47.5771954,-122.2975592,gallery,,,False,NORTH BEACON HILL,0,,,,130.33,3.0,True
+node,11945106816,Nepantla Cultural Arts Gallery,47.5187193,-122.3561185,gallery,,,False,SOUTH DELRIDGE,0,,,,32.0,3.0,True
+node,14027816501,Occidental Fine Arts Center,47.5995732,-122.3331248,gallery,,,False,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,2351712318,Occidental Gallery,47.5997569,-122.3331212,gallery,,,False,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,12148056155,Onyx Fine Art Gallery,47.6127078,-122.3354719,gallery,,,False,DOWNTOWN COMMERCIAL,36,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+node,4840570400,Seattle Artist Co-op,47.6914343,-122.355109,gallery,,,False,GREENWOOD,0,,,,117.0,3.0,True
+node,11555403820,Spartan Royal Mansion Gallery,47.5505444,-122.3189918,gallery,,,False,GEORGETOWN,0,,,,81.0,3.0,True
+node,2351726154,Stonington Gallery,47.599075,-122.333106,gallery,,,False,PIONEER SQUARE,10,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,12942505992,The Seattle Light Room,47.5559092,-122.2701002,gallery,,,False,LAKEWOOD/SEWARD PARK,0,,,,22.67,3.0,True
+node,2936142197,Tobya Art Gallery,47.5769978,-122.297421,gallery,,,False,NORTH BEACON HILL,0,,,,130.33,3.0,True
+node,2158761201,Vermillion,47.6144208,-122.3179514,gallery,,,False,CAPITOL HILL,4,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,399.33,3.0,True
+way,160545994,Burke Museum of Natural History and Culture,47.6602487,-122.3114605875,museum,en:Burke Museum of Natural History and Culture,Q388376,True,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,49747361,Center for Wooden Boats,47.62721048,-122.33591334,museum,en:Center for Wooden Boats,Q5059922,True,SLU/CASCADE,8,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+way,161587729,Chihuly Garden and Glass,47.62053285535715,-122.34997348392858,museum,en:Chihuly Garden and Glass,Q5097315,True,QUEEN ANNE,16,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,343.67,3.0,True
+way,681314682,Coast Guard Museum Northwest,47.59060937777778,-122.33774382222221,museum,,Q5138152,True,SODO,1,,,,117.33,3.0,True
+node,6926139437,Connections Museum,47.5407112,-122.32325,museum,en:Connections Museum,Q6940805,True,GEORGETOWN,0,,,,81.0,3.0,True
+node,2561809369,Discovery Portal,47.6159388,-122.334652,museum,,,False,SLU/CASCADE,35,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+node,2400948772,Gates Foundation Visitor Center,47.6227967,-122.3472514,museum,,,False,SLU/CASCADE,16,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+way,460348213,Georgetown Steam Plant,47.54289247777778,-122.31626021111111,museum,en:Georgetown Steam Plant,Q5547045,True,GEORGETOWN,0,,,,81.0,3.0,True
+way,54029687,Henry Art Gallery,47.656544415789476,-122.3117282368421,museum,en:Henry Art Gallery,Q5717411,True,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+node,356550191,Klondike Gold Rush National Historical Park,47.599381,-122.331864,museum,,,False,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+way,233293332,Log House Museum,47.57760424000001,-122.41093083999999,museum,,,False,ALKI,0,,,,34.0,3.0,True
+way,161587742,MoPOP: Museum of Pop Culture,47.62148065,-122.34825493428572,museum,en:Museum of Pop Culture,Q1384356,True,QUEEN ANNE,16,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,343.67,3.0,True
+node,4346366056,Museum of History and Industry,47.6275114,-122.3367506,museum,en:Museum of History & Industry,Q6940877,True,SLU/CASCADE,9,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+node,2404244825,Museum of Illusions,47.6096276,-122.334395,museum,,,False,DOWNTOWN COMMERCIAL,35,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+way,438457488,National Nordic Museum,47.668220125000005,-122.39168829166665,museum,en:National Nordic Museum,Q7050698,True,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,158605688,Northwest African American Museum,47.589118847222224,-122.30183332222221,museum,,Q7059902,True,MOUNT BAKER,0,,,,108.67,3.0,True
+way,436763068,Northwest Seaport,47.628174333333334,-122.3368076,museum,en:Northwest Seaport,Q7060198,True,SLU/CASCADE,8,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+way,394955903,Pacific Science Center,47.619572087142856,-122.35126608428571,museum,en:Pacific Science Center,Q3848341,True,QUEEN ANNE,15,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,343.67,3.0,True
+node,12854477477,RE-PC Computer Museum,47.5886384,-122.3267139,museum,,,False,SODO,1,,,,117.33,3.0,True
+node,1851741441,Seattle Art Museum,47.6077008,-122.3385575,museum,en:Seattle Art Museum,Q1816301,True,DOWNTOWN COMMERCIAL,34,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+way,36839785,Seattle Asian Art Museum,47.63031113061224,-122.31432142040816,museum,en:Seattle Asian Art Museum,Q836066,True,CAPITOL HILL,0,,,,399.33,3.0,True
+node,2494550791,Seattle Children's Museum,47.621462,-122.3509886,museum,en:Seattle Children's Museum,Q7442070,True,QUEEN ANNE,12,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,343.67,3.0,True
+node,4829362480,Seattle Municipal Tower Gallery,47.6050474,-122.3295578,museum,,,False,DOWNTOWN COMMERCIAL,19,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+node,2867170764,Seattle Pinball Museum,47.5980084,-122.3248559,museum,,,False,CHINATOWN/INTERNATIONAL DISTRICT,5,citizenM Seattle Pioneer Square,g60878-d24053104,157.0,168.33,3.0,True
+node,4147984989,Seattle Presents,47.6050663,-122.3300364,museum,,,False,DOWNTOWN COMMERCIAL,19,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+node,5908598837,Unity Museum,47.6610046,-122.3133224,museum,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+node,2965374552,Wing Luke Museum,47.5982461,-122.3228705,museum,,Q8025096,True,CHINATOWN/INTERNATIONAL DISTRICT,3,Best Western Plus Pioneer Square Hotel Downtown,g60878-d72572,205.0,168.33,3.0,True
+node,14353307349,Yick Fung Co.,47.5982205,-122.3227402,museum,,,False,CHINATOWN/INTERNATIONAL DISTRICT,2,Arctic Club Hotel,g60878-d677260,217.0,168.33,3.0,True
+way,1036639868,12th Ave Square Park,47.6073265375,-122.316460575,park,,,False,FIRST HILL,4,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,198.0,3.0,True
+way,67116771,12th Avenue South Viewpoint,47.57792574285714,-122.31745967142857,park,,,False,NORTH BEACON HILL,0,,,,130.33,3.0,True
+way,338550574,12th West and West Howe Park,47.63658158666667,-122.37339092,park,,,False,QUEEN ANNE,0,,,,343.67,3.0,True
+way,858773084,1st Avenue South Street End,47.54300516,-122.33402016,park,,,False,GEORGETOWN,0,,,,81.0,3.0,True
+way,344614207,28th Avenue Northwest Street End,47.66743612941177,-122.39283308823529,park,,,False,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,295020955,3001 E Madison Park,47.62502963529412,-122.29334311764705,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,293091048,36th Avenue Northwest Street End,47.66855567142857,-122.40354115714285,park,,,False,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,861130584,48th and Charlestown Landbanked Site,47.56998121666667,-122.39390081666666,park,,,False,ALASKA JUNCTION,0,,,,116.67,3.0,True
+way,337082891,51st Avenue Northeast Street End,47.65582886,-122.27204692000001,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,53788270,59th Street Park,47.67097905,-122.35322364999999,park,,,False,PHINNEY RIDGE,0,,,,35.0,3.0,True
+way,50275555,6th Avenue Northwest Pocket Park,47.68425082,-122.36365719999999,park,,,False,GREENWOOD,0,,,,117.0,3.0,True
+way,294624242,72nd Avenue South Street End,47.51157542,-122.24382756,park,,,False,RAINIER VIEW,0,,,,36.0,3.0,True
+way,49232846,A. B. Ernst Park,47.65004271666667,-122.34876253333334,park,,,False,FREMONT,2,Hotel Hotel,g60878-d3440163,43.0,111.0,3.0,True
+way,1330250100,Accidental Park,47.6595323,-122.35554864000001,park,,,False,FREMONT,1,Staybridge Suites Seattle - Fremont by IHG,g60878-d6610266,149.0,111.0,3.0,True
+way,50275581,Albert Davis Park,47.720164375,-122.29879115,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,244502181,Alice Ball Park,47.688087780000004,-122.3549982,park,,,False,GREENWOOD,0,,,,117.0,3.0,True
+way,50275550,Alki Playground,47.57888437142857,-122.4071102,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,50275578,Alvin Larkins Park,47.61433218333334,-122.28871878333332,park,en:Alvin Larkins Park,Q4738153,True,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,50275547,Andover Place,47.568545171428575,-122.40962875714285,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,50275554,Arapahoe Triangle,47.65130794,-122.40908446,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,216282720,Arcade Plaza,47.61863458888889,-122.32529618333335,park,,,False,CAPITOL HILL,13,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,399.33,3.0,True
+way,31323918,Arroyo Heights Park,47.50465542051282,-122.38469376153847,park,,,False,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,339588867,Arroyos Natural Area,47.50642099545455,-122.38945812727273,park,,,False,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,231761354,Atlantic Street Park,47.58913626428572,-122.30561835714286,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,23615660,Aubrey Davis Park,47.591123241791045,-122.24369701791043,park,,Q6818289,True,,0,,,,,,
+way,50321777,B.F. Day Playfield,47.6561383,-122.3492952142857,park,,,False,FREMONT,2,Hotel Hotel,g60878-d3440163,43.0,111.0,3.0,True
+way,50321787,Baker Park,47.6900551,-122.37490677142857,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,50321784,Ballard Commons Park,47.67053877777778,-122.3852377,park,,Q118112792,True,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,50321786,Ballard Corners Park,47.67419776153846,-122.3790481,park,,,False,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,50321775,Ballard Playground,47.672856360000004,-122.39129736,park,,Q49473542,True,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,56176619,Bamboo Park,47.5415927,-122.28979673125,park,,,False,NEW HOLLY,0,,,,39.67,3.0,True
+way,296586214,Bataan Park,47.5462954,-122.3681055625,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,38655779,Bayview Playground,47.64381000555555,-122.38682834444444,park,,Q49473935,True,MAGNOLIA,0,,,,81.0,3.0,True
+way,50329131,Bayview-Kinnear Park,47.62903602,-122.36015944,park,,,False,QUEEN ANNE,3,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,326456948,Beacon Place,47.59610778,-122.31871277999998,park,,,False,CHINATOWN/INTERNATIONAL DISTRICT,0,,,,168.33,3.0,True
+way,294394890,Beaver Lodge Sanctuary,47.642737125,-122.2852494625,park,,,False,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,460084962,Bell Street Park,47.614362650000004,-122.3452012,park,,Q19866508,True,BELLTOWN,29,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,141.33,3.0,True
+way,50329137,Bellevue Place,47.62702792,-122.32774306666667,park,,,False,EASTLAKE - EAST,5,"Astra Hotel, Seattle, a Tribute Portfolio Hotel",g60878-d23869561,120.0,10.33,3.0,True
+way,50329129,Belltown Cottage Park,47.61395844,-122.3509785,park,,,False,BELLTOWN,19,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,141.33,3.0,True
+way,50415041,Belvedere Park,47.58064790769231,-122.37734581538461,park,,Q65032367,True,NORTH ADMIRAL,0,,,,65.0,3.0,True
+way,50419101,Belvoir Place,47.65492323125,-122.28345647500001,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,231761355,Benvenuto Viewpoint,47.5899911804878,-122.3030127914634,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,50419096,Bergen Place,47.668362020000004,-122.38449494000001,park,,Q118898176,True,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,50419095,Bhy Kracke Park,47.630374904,-122.34830456,park,,,False,QUEEN ANNE,3,Courtyard by Marriott Seattle Downtown/Lake Union,g60878-d223938,122.0,343.67,3.0,True
+way,50536563,Bitter Lake Reservoir Open Space,47.73086145348837,-122.34863135348837,park,,,False,BITTERLAKE,0,,,,130.0,3.0,True
+way,355786353,Black Panther Park,47.492906100000006,-122.24012378571429,park,en:Black Panther Park,,True,,0,,,,,,
+way,234054122,Blaine Place,47.6267973,-122.36415160454546,park,,,False,QUEEN ANNE,2,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,50536558,Blue Ridge Circle,47.704343011111106,-122.38046623333334,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,295167412,Blue Ridge Park,47.701704825,-122.3904931,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,295171479,Blue Ridge Places,47.70321961052632,-122.38121478947369,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,50536572,Boren Place,47.60512165,-122.32103615,park,,,False,FIRST HILL,9,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,198.0,3.0,True
+way,234053991,Boylston Place,47.609909900000005,-122.32104403999999,park,,,False,CAPITOL HILL,12,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,399.33,3.0,True
+way,887310372,Bridge Gear Park,47.57190684615385,-122.3495436,park,,,False,COMMERCIAL HARBOR ISLAND,0,,,,3.33,3.0,True
+way,50536564,Brighton Playfield,47.54816592,-122.28222436000001,park,,,False,HILLMAN CITY,0,,,,28.0,3.0,True
+way,397508979,Broadway Hill Park,47.62333784,-122.31852666,park,,,False,CAPITOL HILL,0,,,,399.33,3.0,True
+way,161502322,Bryant Park,47.6753805625,-122.2841132125,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,1150308482,Building Park,47.65998956,-122.31474462000001,park,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,158721036,Cal Anderson Park,47.61703943333333,-122.31894881666666,park,en:Cal Anderson Park,Q12054012,True,CAPITOL HILL,3,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,399.33,3.0,True
+way,160680851,Calkins Landing,47.585158285714286,-122.25325095714285,park,,,False,,0,,,,,,
+way,859841612,Captain's Park,47.52330605,-122.39284655624999,park,,,False,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,9108781,Carkeek Park,47.71100134363636,-122.36908669818182,park,,Q5039739,True,BITTERLAKE,0,,,,130.0,3.0,True
+way,51475864,Carl S. English Jr. Botanical Gardens,47.66647601265823,-122.3973956556962,park,en:Carl S. English Jr. Botanical Gardens,Q5040751,True,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,50622237,Carleton Center,47.63944889444444,-122.40640963333334,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,50622236,Carleton Highlands,47.6501188625,-122.415952675,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,187681267,Carr Park,47.6494275,-122.33911330000001,park,,,False,WALLINGFORD,2,Hotel Hotel,g60878-d3440163,43.0,94.33,3.0,True
+way,352673556,Cascade Place,47.666201844444444,-122.35808535555556,park,,,False,PHINNEY RIDGE,0,,,,35.0,3.0,True
+way,25790355,Cascade Playground,47.621680533333326,-122.33249805000001,park,,,False,SLU/CASCADE,17,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+way,215647949,Cayton Corner Park,47.61641415,-122.30769235,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,80217710,Cecil Moses Memorial Park,47.50353888,-122.29761728999999,park,,,False,,0,,,,,,
+way,50622252,Cedar Park,47.72599505,-122.28813604999999,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,363391793,Central Park,47.56347072368421,-122.29684342105264,park,,,False,CLAREMONT/RAINIER VISTA,0,,,,38.0,3.0,True
+way,50723129,Charles Richey Senior Viewpoint,47.57361018666666,-122.416327145,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,1381831860,Cheryl Chow Park,47.570179215,-122.289461845,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,50783771,Chinook Beach Park,47.520023224999996,-122.25848861666667,park,,,False,RAINIER VIEW,0,,,,36.0,3.0,True
+way,50786465,Christie Park,47.659318999999996,-122.31902807857144,park,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,51473916,College Street Park,47.582731620000004,-122.29455184000001,park,,Q115683035,True,MOUNT BAKER,0,,,,108.67,3.0,True
+way,159261992,Columbia Park,47.559763261538464,-122.28739673076923,park,,Q112999613,True,COLUMBIA CITY,0,,,,32.0,3.0,True
+way,51475862,Commodore Park,47.665338989090905,-122.40003110727272,park,,Q5153240,True,MAGNOLIA,0,,,,81.0,3.0,True
+way,51805194,Corliss Place,47.665272040000005,-122.33091664000001,park,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+way,50723126,Cormorant Cove,47.57094411764706,-122.41115565294116,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,31652093,Cottage Grove Park,47.55429481666666,-122.36514563333333,park,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+way,51805182,Counterbalance Park,47.62571734,-122.35637979999998,park,,,False,QUEEN ANNE,5,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,340196934,Cove Park,47.523398564285706,-122.39365716428571,park,,,False,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,169907554,Cowen Park,47.672337404761905,-122.31258363809523,park,,Q49480727,True,ROOSEVELT/RAVENNA,0,,,,248.33,3.0,True
+way,51805195,Crescent Place,47.68431518,-122.33303277,park,,,False,ROOSEVELT/RAVENNA,0,,,,248.33,3.0,True
+way,51805184,Crown Hill Glen,47.6936983,-122.38142802,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,334087229,Crown Hill Park,47.696738149999995,-122.37351511666667,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,26397951,Daejeon Park,47.59210195897436,-122.31212347692308,park,,Q116263904,True,NORTH BEACON HILL,0,,,,130.33,3.0,True
+way,51809145,Dakota Place Park,47.56686284,-122.38712665999999,park,,,False,ALASKA JUNCTION,0,,,,116.67,3.0,True
+way,490021673,Dallas Avenue South Triangle,47.5298483,-122.3200336,park,,,False,SOUTH PARK,0,,,,45.0,3.0,True
+way,557154129,David Rodgers Park,47.644243144444445,-122.35956296666667,park,,Q49553136,True,QUEEN ANNE,0,,,,343.67,3.0,True
+way,50419099,Day Street Boat Ramp,47.590533190909085,-122.28630439090908,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,51809150,Dearborn Park,47.553683725000006,-122.296856175,park,,Q49482367,True,MID BEACON HILL,0,,,,56.33,3.0,True
+way,31658929,Delridge Playfield,47.562327599999996,-122.36365116470589,park,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+way,51809157,Denny Blaine Lake Park,47.6183503625,-122.284881075,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,25788265,Denny Park,47.618965422222225,-122.34119412222223,park,en:Denny Park,Q5259218,True,SLU/CASCADE,28,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+way,253553517,Denny Yard,47.65749540909091,-122.3089196909091,park,,Q49482793,True,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,1069960287,Detective Cookie Chess Park,47.520183214285716,-122.27013220714285,park,,,False,RAINIER BEACH,0,,,,75.33,3.0,True
+way,36414977,Dick Thurnau Memorial Park,47.5036742375,-122.34305386666666,park,,,False,,0,,,,,,
+way,51809143,Don Armeni Boat Ramp,47.59273380384615,-122.38225198461538,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,26397758,Donnie Chin International Children’s Park,47.596914240000004,-122.32348655999999,park,en:Donnie Chin International Children's Park,Q63476316,True,CHINATOWN/INTERNATIONAL DISTRICT,2,Arctic Club Hotel,g60878-d677260,217.0,168.33,3.0,True
+way,161084248,Dr. Blanche Lavizzo Park,47.60020939090909,-122.30420411363637,park,,,False,JUDKINS PARK/NORTH BEACON HILL,0,,,,72.67,3.0,True
+way,26398092,Dr. Jose Rizal Park,47.593389816666665,-122.31813172777778,park,en:Dr. Jose Rizal Park,Q7339078,True,NORTH BEACON HILL,0,,,,130.33,3.0,True
+way,31658933,Dragonfly Garden,47.566772996153844,-122.36752801538462,park,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+way,391097882,Duwamish Garden,47.50098716153846,-122.28979761538461,park,,,False,,0,,,,,,
+way,155090538,Duwamish Hill Preserve,47.50149960769231,-122.2853604,park,,,False,,0,,,,,,
+way,80061506,Duwamish Park,47.498562871428575,-122.2792766142857,park,,,False,,0,,,,,,
+way,887310373,Duwamish River People’s Park and Shoreline Habitat,47.52511313043478,-122.31032196956521,park,,,False,,0,,,,,,
+way,51809148,Duwamish Waterway Park,47.531307559999995,-122.31956381333333,park,,,False,SOUTH PARK,0,,,,45.0,3.0,True
+way,31696963,E.C. Hughes Playground,47.532441399999996,-122.36994681428573,park,,,False,ROXHILL/WESTWOOD/ARBOR HEIGHTS,0,,,,103.67,3.0,True
+way,293941439,East Allison Street End,47.6492552,-122.32494173888888,park,,,False,EASTLAKE - WEST,0,,,,46.33,3.0,True
+way,293941088,East Boston Street End,47.638285950000004,-122.32950613333334,park,,,False,EASTLAKE - WEST,1,Silver Cloud Hotel - Seattle Lake Union,g60878-d123022,132.0,46.33,3.0,True
+way,293941671,East Edgar Street End,47.6444668,-122.31648201428571,park,,,False,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,306759592,East Gateway Park,47.63505528,-122.3012935,park,,,False,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,56241421,East Hamlin Street End,47.64562153,-122.32729581000001,park,,,False,EASTLAKE - WEST,0,,,,46.33,3.0,True
+way,293941656,East Hamlin Street End,47.64563246,-122.31630458,park,,,False,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,1374869283,East Harrison Street End,47.62264508571429,-122.28266342857144,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,294466965,East Highland Drive Street End,47.62973158888889,-122.27849021111109,park,,,False,MADISON PARK,0,,,,15.33,3.0,True
+way,294466964,East Lee Street End,47.6309507,-122.27714786666667,park,,,False,MADISON PARK,0,,,,15.33,3.0,True
+way,293941212,East Louisa Street End,47.64201015263158,-122.32958835263157,park,,,False,EASTLAKE - WEST,0,,,,46.33,3.0,True
+way,294859341,East Mercer Street End,47.62538046363636,-122.28218162727272,park,,,False,MADISON PARK,0,,,,15.33,3.0,True
+way,40831086,East Montlake Park,47.64612240961538,-122.30020038269231,park,,Q5329008,True,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,294467345,East Olive Lane Street End,47.616458783333336,-122.28021176666668,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,385181766,East Pine Street End,47.61520046,-122.28112078,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,50419098,East Portal View,47.590125064285715,-122.28738719285715,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,294466966,East Prospect Street End,47.6285203875,-122.27910365,park,,,False,MADISON PARK,0,,,,15.33,3.0,True
+way,47570199,East Queen Anne Playfield,47.636185985714285,-122.35387098571428,park,,,False,QUEEN ANNE,0,,,,343.67,3.0,True
+way,293941621,East Shelby Street End,47.646935739999996,-122.31632534,park,,,False,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,335080503,Eastlake Triangle,47.62816998333333,-122.32907211666667,park,,,False,SLU/CASCADE,5,"Astra Hotel, Seattle, a Tribute Portfolio Hotel",g60878-d23869561,120.0,277.67,3.0,True
+way,234058699,Eastmont Place,47.637726657142856,-122.40557474285713,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,41293170,Ella Bailey Park,47.64057344615385,-122.39144743076923,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,51870593,Emma Schmitz Memorial Overlook,47.56297825714285,-122.40617403928572,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,51870591,Endolyne Park,47.51443411666667,-122.39430926666667,park,,,False,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,54882924,Ercolini Park,47.56153386,-122.39308084,park,,,False,ALASKA JUNCTION,0,,,,116.67,3.0,True
+way,414515054,Fairmount Park,47.57966659047619,-122.38227041904763,park,,,False,NORTH ADMIRAL,0,,,,65.0,3.0,True
+way,32123475,Fairmount Playfield,47.5538941,-122.38080576842106,park,,,False,ALASKA JUNCTION,0,,,,116.67,3.0,True
+way,445746567,Fairview Avenue East Street End,47.6433525,-122.32860494285714,park,,,False,EASTLAKE - WEST,0,,,,46.33,3.0,True
+way,13515109,Fairview Park,47.64757994,-122.32493943,park,en:Fairview Park (Seattle),Q5430844,True,EASTLAKE - WEST,0,,,,46.33,3.0,True
+way,432237209,Fauntleroy Creek Ravine,47.522449949999995,-122.39228281999999,park,,,False,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,31112354,Fauntleroy Park,47.519354174193545,-122.38261092580646,park,,Q5438243,True,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,237315576,Fauntleroy Place,47.56269538,-122.37982808,park,,,False,ALASKA JUNCTION,0,,,,116.67,3.0,True
+way,52128533,Firehouse Mini Park,47.60845477142857,-122.30854308571429,park,,,False,CENTRAL AREA/SQUIRE PARK,1,Silver Cloud Hotel - Seattle Broadway,g60878-d281658,139.0,164.0,3.0,True
+way,52128532,First Hill Park,47.61189067619048,-122.32562834285714,park,,Q111146019,True,FIRST HILL,20,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,198.0,3.0,True
+way,145497634,First Hill Park,47.58239003999999,-122.24341239999998,park,,,False,,0,,,,,,
+way,419546353,Fletcher Place,47.519118416666664,-122.26152939999999,park,,,False,RAINIER BEACH,0,,,,75.33,3.0,True
+way,161084252,Flo Ware Park,47.59950951111111,-122.29596264444444,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+node,14104352506,Fourth & Madison Plaza,47.6052002,-122.3332622,park,,,False,DOWNTOWN COMMERCIAL,25,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+way,49734703,Franklin Place,47.62849432,-122.3595112,park,,,False,QUEEN ANNE,4,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,8097422,Fremont Canal Park,47.65196858918919,-122.35803660540542,park,,,False,FREMONT,2,Hotel Hotel,g60878-d3440163,43.0,111.0,3.0,True
+way,32527194,Fremont Peak Park,47.66114747272727,-122.35668208181819,park,,Q5501614,True,FREMONT,0,,,,111.0,3.0,True
+way,52135055,Frink Park,47.59860256410256,-122.29053796923078,park,en:Frink Park,Q5504617,True,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,296114452,Fritz Hedges Waterway Park,47.65219408571429,-122.31641625357143,park,en:Fritz Hedges Waterway Park,Q105343857,True,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,52135059,Froula Park,47.68072509285714,-122.31431604285714,park,,Q49492295,True,ROOSEVELT/RAVENNA,0,,,,248.33,3.0,True
+way,231761360,Future Sister City Park,47.58978187608695,-122.30940501739131,park,,,False,NORTH BEACON HILL,0,,,,130.33,3.0,True
+way,160646665,Garfield Landing,47.58360564,-122.2526376,park,,,False,,0,,,,,,
+way,52201954,Garfield Playfield,47.60723022857143,-122.30132567142857,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,1216391547,Georgetown Parklet,47.544281133333335,-122.32116832666667,park,,,False,GEORGETOWN,0,,,,81.0,3.0,True
+way,52141605,Georgetown Playfield,47.5517036,-122.3213111625,park,,,False,GEORGETOWN,0,,,,81.0,3.0,True
+way,52324869,Gerber Park,47.6076498,-122.2966459,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,726576967,Gilman Avenue West Street End,47.66603684,-122.402558125,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,52324866,Gilman Playground,47.667236572727276,-122.3698750090909,park,,Q49493835,True,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,1305995983,Glendale Forest,47.510856411111114,-122.32256436666665,park,,,False,,0,,,,,,
+way,159483662,Golden Gardens Park,47.691150407462686,-122.40250178507463,park,,Q5579416,True,BALLARD NORTH,0,,,,112.67,3.0,True
+way,56241424,Good Turn Park,47.65064705,-122.3236528,park,,,False,EASTLAKE - WEST,1,"Staypineapple, University Inn, University District",g60878-d100581,105.0,46.33,3.0,True
+way,52324868,Grand Army of the Republic Cemetery,47.63642689090909,-122.31626349090908,park,,,False,CAPITOL HILL,0,,,,399.33,3.0,True
+way,161365561,Greenwood Park,47.69293652,-122.35048859999999,park,,,False,GREENWOOD,0,,,,117.0,3.0,True
+way,332305533,Greenwood Triangle,47.66896907619048,-122.36101276190476,park,,,False,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,31651656,Greg Davis Park,47.554615160000004,-122.36654188666667,park,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+way,460084687,Growing Vine Street Headwaters Park,47.61822894444444,-122.34620836666666,park,,,False,SLU/CASCADE,23,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+way,52496966,Hamilton Viewpoint Park,47.5926992765625,-122.3858051796875,park,,Q5645229,True,NORTH ADMIRAL,0,,,,65.0,3.0,True
+way,52969833,Harrison Ridge Greenbelt,47.61967201071428,-122.29058289642856,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,53610784,Hiawatha Playfield,47.5780485,-122.38526978,park,,,False,NORTH ADMIRAL,0,,,,65.0,3.0,True
+way,174696307,High Point Commons Park,47.545416941666666,-122.37206414999999,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,31697823,High Point Community Center and Playfield,47.54064421538461,-122.37336903076924,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,296586211,High Point Pond Park,47.549057225,-122.36990301666667,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,358944270,Highland Drive Parkway,47.629835379999996,-122.35293908999999,park,,,False,QUEEN ANNE,3,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,333892011,Highland Place,47.62965082857143,-122.35549188571429,park,,,False,QUEEN ANNE,3,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,422104770,Hilltop Park,47.490188884999995,-122.30049060500001,park,,Q49501760,True,,0,,,,,,
+way,26397746,Hing Hay Park,47.598553288235294,-122.32602191176471,park,,Q14713670,True,CHINATOWN/INTERNATIONAL DISTRICT,6,Renaissance Seattle Hotel,g60878-d100554,146.0,168.33,3.0,True
+way,54905019,Hitt's Hill Park,47.5540038,-122.28473658461539,park,,,False,COLUMBIA CITY,0,,,,32.0,3.0,True
+way,1308037479,Hoa Mai Park,47.598708457142855,-122.31597775714286,park,,,False,CHINATOWN/INTERNATIONAL DISTRICT,0,,,,168.33,3.0,True
+way,54905018,Homer Harris Park,47.61743092857143,-122.30097177142856,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,54905017,Horton Hill Corridor,47.57376703999999,-122.28711619999999,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,54905008,Howell Park,47.61754523333333,-122.28056556666667,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,77303369,Hubbard Homestead Park,47.710144892857144,-122.32469469285715,park,,,False,NORTHGATE,0,,,,335.0,3.0,True
+way,54905011,Hunter Boulevard,47.57300616,-122.28498758666666,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,294897971,Hyde Place,47.63229573529412,-122.28290637058824,park,,,False,MADISON PARK,0,,,,15.33,3.0,True
+way,32144206,I-5 Colonnade Park,47.63508312173913,-122.32324772173914,park,,Q5967559,True,EASTLAKE - EAST,1,Silver Cloud Hotel - Seattle Lake Union,g60878-d123022,132.0,10.33,3.0,True
+way,55174405,Inverness Ravine,47.69109885,-122.280729775,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,1251841258,Jack and Irene Curran Fountain Plaza,47.713132353125,-122.33814119375,park,,,False,NORTHGATE,0,,,,335.0,3.0,True
+way,231761377,Jimi Hendrix Park,47.588935916666664,-122.30106070833334,park,,Q16892905,True,MOUNT BAKER,0,,,,108.67,3.0,True
+way,56176612,John C. Little Senior Park,47.53830858378378,-122.28649984864865,park,,,False,NEW HOLLY,0,,,,39.67,3.0,True
+way,231761365,Judge Charles M. Stokes Overlook,47.59163438181818,-122.30683778636363,park,,,False,JUDKINS PARK/NORTH BEACON HILL,0,,,,72.67,3.0,True
+way,296586210,Judy Fey Park,47.54811655555555,-122.37283062222224,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,305635843,Julia Lee's Park,47.6223370625,-122.2965549875,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,56176621,Junction Plaza,47.561238816666666,-122.3858541,park,,,False,ALASKA JUNCTION,0,,,,116.67,3.0,True
+way,366749670,Katharine Colman Triangle,47.520939575,-122.387776175,park,,,False,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,49734702,Kerry Park,47.62936405,-122.35995318333333,park,en:Kerry Park,Q6394618,True,QUEEN ANNE,2,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,56178741,Keystone Place,47.67031887142857,-122.33383318571428,park,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+way,52128531,Kilbourne Park,47.52126711428571,-122.38819923571428,park,,,False,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,49321099,Kinnear Park,47.62721854,-122.36771536500001,park,,Q6414047,True,QUEEN ANNE,2,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,56178744,Kinnear Place,47.626212216666666,-122.357213,park,,,False,QUEEN ANNE,5,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,360433186,Kirke Park,47.68050575714285,-122.36804428571429,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,56178742,Kiwanis Memorial Preserve Park,47.66264398305085,-122.40139353728813,park,,Q6418856,True,MAGNOLIA,0,,,,81.0,3.0,True
+way,56178745,Kiwanis Ravine Overlook,47.66021433333333,-122.40310525,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,25793222,Kobe Terrace Park,47.600866016,-122.324830032,park,,Q6424338,True,CHINATOWN/INTERNATIONAL DISTRICT,10,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,168.33,3.0,True
+node,14319963801,Kramer Creek,47.7098273,-122.298522,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,293126948,Lake City Beach Park,47.72294642,-122.2811484,park,,Q22073393,True,LAKECITY,0,,,,158.67,3.0,True
+way,1230957069,Lake City Living Memorial Triangle,47.71692561538461,-122.28380738461539,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,1159825001,Lake City Memorial Triangle,47.71884405,-122.29527880833332,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,50275579,Lake City Mini-Park,47.7191528625,-122.2958641,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,56395172,Lake People (Xacua'bs) Park,47.569066140000004,-122.29204606,park,,Q6477347,True,CLAREMONT/RAINIER VISTA,0,,,,38.0,3.0,True
+way,56395183,Lakeridge Park,47.506911537209305,-122.24742761627908,park,,Q49513893,True,RAINIER VIEW,0,,,,36.0,3.0,True
+way,56395176,Lakeridge Playfield,47.51048848888889,-122.24695183333334,park,,,False,RAINIER VIEW,0,,,,36.0,3.0,True
+way,52969836,Lakeview Park,47.62203596190476,-122.28471635714286,park,,Q14713787,True,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,295867553,Lakeview Place,47.62931071666666,-122.32566960000001,park,,Q16893950,True,EASTLAKE - EAST,3,EVEN Hotel Seattle Downtown - Lake Union by IHG,g60878-d13668258,127.0,10.33,3.0,True
+way,159261821,Lakewood Playground,47.55893132,-122.27019135999998,park,,,False,LAKEWOOD/SEWARD PARK,0,,,,22.67,3.0,True
+way,56395162,Lakewood Triangle,47.57611295,-122.28374776666665,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,294898046,Lambert Place,47.632076600000005,-122.28391385,park,,,False,MADISON PARK,0,,,,15.33,3.0,True
+way,56395171,Landing Parkway,47.57334688888889,-122.28204831851852,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,53589176,Laurelhurst Playfield,47.660134740000004,-122.2783602,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+node,14109170433,Laurelhurst Triangle,47.6526865,-122.2774615,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,56629212,Laurelhurst Triangle,47.6527034,-122.277455275,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,56629230,Leschi-Lake Dell Natural Area,47.60493777222222,-122.28730755555554,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,56629389,Lewis Park,47.59282122352941,-122.31444625294117,park,,,False,NORTH BEACON HILL,0,,,,130.33,3.0,True
+way,34150701,Licton Springs Park,47.6983748511628,-122.33887030232559,park,,,False,NORTHGATE,1,Hampton Inn & Suites by Hilton Seattle/Northgate,g60878-d10627376,122.0,335.0,3.0,True
+way,31065701,Lincoln Park,47.532041464,-122.39664035199999,park,en:Lincoln Park (Seattle),Q6550922,True,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,36413699,Linden Orchard Park,47.67805670833334,-122.34768396666668,park,,,False,PHINNEY RIDGE,0,,,,35.0,3.0,True
+way,56393779,Little Brook Park,47.731407100000006,-122.29456395,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,174195377,Llandover Woods,47.73324796756757,-122.3629785945946,park,,Q14923125,True,BITTERLAKE,0,,,,130.0,3.0,True
+way,50536573,Louisa Boren Park,47.635242252380955,-122.31207927142857,park,,Q6688498,True,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,31870314,Lowman Beach Park,47.540124766666665,-122.3971719,park,,,False,MORGAN,0,,,,53.0,3.0,True
+way,53588536,Loyal Heights Playfield,47.68437228333334,-122.38353716666666,park,,Q49520004,True,BALLARD NORTH,0,,,,112.67,3.0,True
+way,172886452,Luna Park Pier,47.59530244,-122.38751930000001,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,56241429,Lynn Street Park,47.63978388888889,-122.32960177777778,park,,,False,EASTLAKE - WEST,0,,,,46.33,3.0,True
+way,405412059,MacDonald Memorial Preserve,47.71283256923077,-122.24683586923076,park,,,False,,0,,,,,,
+way,62207148,MacLean Park,47.636365739999995,-122.34535842,park,,,False,QUEEN ANNE,0,,,,343.67,3.0,True
+way,56178459,Madison Park North Beach,47.639223279999996,-122.27672246,park,,,False,MADISON PARK,0,,,,15.33,3.0,True
+way,57522839,Madrona Briar Patch,47.6152545,-122.28438223333335,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,30199408,Madrona Playground,47.61111696,-122.28998612000001,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,346054754,Magnolia Manor Park,47.65148566727273,-122.391798,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,37094857,Maple Leaf Community Gardens,47.70297668,-122.32215586,park,,,False,NORTHGATE,1,Hampton Inn & Suites by Hilton Seattle/Northgate,g60878-d10627376,122.0,335.0,3.0,True
+way,290617734,Maple Leaf Reservoir Park,47.690651005,-122.31532053000001,park,,,False,NORTHGATE,0,,,,335.0,3.0,True
+way,1338421684,Maple Park,47.56501156363636,-122.29709745454547,park,,,False,CLAREMONT/RAINIER VISTA,0,,,,38.0,3.0,True
+way,53608260,Maple Wood Playfield,47.56002954210527,-122.31896870526316,park,,,False,MID BEACON HILL,0,,,,56.33,3.0,True
+way,57850379,Marra-Desimone Park,47.52159685,-122.32800424375,park,,Q6772773,True,SOUTH PARK,0,,,,45.0,3.0,True
+way,57637326,Marshall Park,47.6295526,-122.36687298571428,park,,Q14713805,True,QUEEN ANNE,0,,,,343.67,3.0,True
+way,1527988988,Marshall Reserve,47.594218125,-122.386089275,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,57850373,Martha Washington Park,47.542208961538456,-122.2602385,park,,,False,LAKEWOOD/SEWARD PARK,0,,,,22.67,3.0,True
+way,51473915,Martin Luther King Junior Civil Rights Memorial Park,47.5827889625,-122.29728941249999,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,57883622,Marvin's Garden,47.667957435714285,-122.38494395714285,park,,,False,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,52563647,Mayfair Park,47.64313163,-122.35338906,park,,,False,QUEEN ANNE,1,Hotel Hotel,g60878-d3440163,43.0,343.67,3.0,True
+way,333322602,McClellan Place,47.57872764285714,-122.31192141428572,park,,,False,NORTH BEACON HILL,0,,,,130.33,3.0,True
+way,57883627,McGilvra Place,47.61420398333333,-122.31299028333332,park,,,False,CAPITOL HILL,2,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,399.33,3.0,True
+way,57883629,McGraw Square,47.61303001875,-122.33741274583333,park,,Q21016048,True,SLU/CASCADE,36,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+way,51870594,Me-Kwa-Mooks Park,47.563141300000005,-122.40436539090909,park,,Q6802889,True,ALKI,0,,,,34.0,3.0,True
+way,54394873,Meadowbrook Playfield,47.70593589,-122.29432021,park,,Q49524159,True,LAKECITY,0,,,,158.67,3.0,True
+way,31712713,Meadowbrook Pond,47.70621532727273,-122.28908516363636,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,51805187,Meridian Playground,47.66419458421053,-122.33223887368422,park,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+way,49749536,Miller Playfield,47.621509290909096,-122.30613471818182,park,,,False,MILLER PARK,0,,,,30.67,3.0,True
+way,49749535,Miller Triangle,47.620349,-122.305772175,park,,,False,MILLER PARK,0,,,,30.67,3.0,True
+way,34150971,Mineral Springs Park,47.705662762790695,-122.33713733255814,park,,,False,NORTHGATE,1,Hampton Inn & Suites by Hilton Seattle/Northgate,g60878-d10627376,122.0,335.0,3.0,True
+way,1029436376,Mini Mart City Park,47.544137819999996,-122.31923528,park,,,False,GEORGETOWN,0,,,,81.0,3.0,True
+way,40833029,Montlake Playfield,47.64211438064516,-122.3093374483871,park,,Q6906051,True,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,339596621,Morgan Junction Park,47.545789575,-122.3875154,park,,,False,MORGAN,0,,,,53.0,3.0,True
+way,57885591,Mount Baker Ridge Viewpoint,47.5904899,-122.28933608,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,57885587,Mount Claire Park,47.580918435294116,-122.28658487058823,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,230598416,Mt. Baker Ridge Viewpoint,47.59003351,-122.29263064,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,296586217,Mulberry Park,47.54319376666666,-122.37268493333333,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,57885588,Nantes Park,47.57956834,-122.39718246,park,,,False,NORTH ADMIRAL,0,,,,65.0,3.0,True
+way,59037675,Nora's Woods,47.608794919999994,-122.29464264,park,,Q18354271,True,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,38505324,North 125th Street End,47.719565327272726,-122.33611757272728,park,,,False,NORTHGATE,0,,,,335.0,3.0,True
+way,12908403,North Passage Point Park,47.65395704,-122.32234329999999,park,en:North Passage Point Park,Q12064411,True,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,703793244,North Shorewood Park,47.51292464705882,-122.36165742352941,park,,,False,,0,,,,,,
+way,53594531,Northacres Park,47.72127534761905,-122.32642042380952,park,en:Northacres Park,Q7057551,True,NORTHGATE,0,,,,335.0,3.0,True
+way,1450143407,Northeast 31st Street End (East),47.65055362222222,-122.27580474444443,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,1450143406,Northeast 31st Street End (West),47.64960988571429,-122.27830195714286,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,293126299,Northeast 43rd Street End,47.65936704,-122.26853616000001,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,59037674,Northeast 60th Street Park,47.67138883333333,-122.32260438333333,park,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+way,35090134,Northgate Park,47.705827449999994,-122.32261093333334,park,,,False,NORTHGATE,1,Hampton Inn & Suites by Hilton Seattle/Northgate,g60878-d10627376,122.0,335.0,3.0,True
+way,160544280,Northlake Park,47.65437152,-122.3209306,park,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,237315577,Northwest 60th Street Viewpoint,47.67230899375,-122.4062480125,park,,,False,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,174692555,Occidental Square,47.60046838333333,-122.33301215,park,,Q7075692,True,PIONEER SQUARE,12,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+node,14109170432,Olga Park,47.6710202,-122.312281,park,,,False,UNIVERSITY,0,,,,247.33,3.0,True
+node,4336174232,Open Water Park,47.6299101,-122.3859584,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,59877064,Orchard Street Ravine,47.53837356666667,-122.38016093333333,park,,,False,MORGAN,0,,,,53.0,3.0,True
+way,56176610,Othello Playground,47.5362034,-122.27788832000002,park,,,False,BRIGHTON/DUNLAP,0,,,,80.33,3.0,True
+way,37623649,Oxbow Park,47.54503562,-122.32166302,park,,Q7115141,True,GEORGETOWN,0,,,,81.0,3.0,True
+way,788353485,Paramount Open Space,47.73696130555555,-122.31708578333334,park,,,False,,0,,,,,,
+way,834352188,Park Drive South Street End,47.52392618333334,-122.26148703333332,park,,,False,RAINIER BEACH,0,,,,75.33,3.0,True
+way,307654911,Park Home Circle,47.670038805000004,-122.305473055,park,,,False,UNIVERSITY,0,,,,247.33,3.0,True
+way,50622238,Parque Libertad,47.526861499999995,-122.3253436,park,,,False,SOUTH PARK,0,,,,45.0,3.0,True
+way,253553527,Parrington Lawn,47.657901366666664,-122.3107429875,park,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,57637336,Parsons Gardens,47.62981722,-122.36615409999999,park,,Q24191211,True,QUEEN ANNE,0,,,,343.67,3.0,True
+way,50536576,Pathways Park,47.667024286111115,-122.28294323333333,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,49668026,Peace Park,47.655659505128206,-122.31932029743591,park,en:Peace Park (Seattle),Q7157416,True,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,59914507,Pelly Place Natural Area,47.54148521818181,-122.3933542909091,park,,,False,MORGAN,0,,,,53.0,3.0,True
+way,32869952,Penguin Park,47.696997399999994,-122.28787607272729,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,58363993,Peppi's Playground,47.60279410666667,-122.29039542666666,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,334438372,Perkins Place,47.68134585,-122.3155892,park,,,False,ROOSEVELT/RAVENNA,0,,,,248.33,3.0,True
+way,57391649,Pier 62,47.608444891666664,-122.34451525000001,park,,,False,DOWNTOWN COMMERCIAL,26,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+way,166768711,Pigeon Point Park,47.56241665277778,-122.35759891944446,park,,,False,PIGEON POINT,0,,,,9.5,2.0,False
+way,53590572,Pinehurst Playground,47.7164849,-122.31452474,park,,Q49542958,True,NORTHGATE,0,,,,335.0,3.0,True
+way,42512155,Pinehurst Pocket Park,47.7141767625,-122.3082819,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,60007122,Plum Tree Park,47.61708407142857,-122.2990670857143,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,1096230137,Portage Bay Vista,47.65174605000001,-122.31250720833333,park,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,52324870,Powell Barnett Park,47.605498366666666,-122.29622010000001,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,25807866,Pratt Park,47.600835364285714,-122.30776117142857,park,,,False,JUDKINS PARK/NORTH BEACON HILL,0,,,,72.67,3.0,True
+way,237315578,Prefontaine Place,47.60183824285714,-122.33086427142858,park,,,False,DOWNTOWN COMMERCIAL,14,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+way,60007123,Prentis I. Frazier Park,47.62295394285714,-122.3015804857143,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,50275556,Pritchard Island Beach,47.528678638461535,-122.2630296923077,park,,,False,RAINIER BEACH,0,,,,75.33,3.0,True
+way,160688701,Proctor Landing,47.58185845,-122.25186933333333,park,,,False,,0,,,,,,
+way,346947703,Public Waterway 17,47.651501676923075,-122.3291034923077,park,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+way,435198163,Puget Boulevard Commons,47.55510649,-122.36439580999999,park,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+way,166768713,Puget Park,47.55798133333334,-122.35591746944445,park,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+way,335772130,Puget Ridge Edible Park,47.553957679999996,-122.35782236,park,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+way,166425179,Puget Sound Park,47.49040601428572,-122.3350031,park,,,False,,0,,,,,,
+way,409613877,Railroad Park,47.641107266666666,-122.34228476666665,park,,,False,QUEEN ANNE,0,,,,343.67,3.0,True
+way,60116526,Rainbow Point,47.682528166666664,-122.32034700000001,park,,,False,ROOSEVELT/RAVENNA,0,,,,248.33,3.0,True
+way,1387352098,Rainier Beach Pickleball Courts,47.52401534999999,-122.27359285,park,,,False,RAINIER BEACH,0,,,,75.33,3.0,True
+way,60116525,Rainier Beach Playfield,47.52489004545455,-122.27348608181819,park,,,False,RAINIER BEACH,0,,,,75.33,3.0,True
+way,347335100,Ravenna Park Triangle,47.66819814,-122.30358124,park,,,False,ROOSEVELT/RAVENNA,0,,,,248.33,3.0,True
+way,88794169,Ravenna Woods,47.662788,-122.30329045,park,,,False,UNIVERSITY,0,,,,247.33,3.0,True
+way,60193646,Ravenna-Eckstein Park,47.67682563333334,-122.30494238,park,,,False,ROOSEVELT/RAVENNA,0,,,,248.33,3.0,True
+way,166768715,Riverview Playfield,47.538619875,-122.34846219583333,park,,Q49551701,True,HIGHLAND PARK,0,,,,53.67,3.0,True
+way,419546358,Roanoke Landing,47.59567548,-122.24641549999998,park,,,False,,0,,,,,,
+way,13801411,Roanoke Park,47.64387333333334,-122.32030689444446,park,,Q7339791,True,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,56073096,Roanoke Park,47.5937113,-122.24535902,park,,,False,,0,,,,,,
+way,445746568,Roanoke Street Mini Park,47.64316231111111,-122.32887657777776,park,,,False,EASTLAKE - WEST,0,,,,46.33,3.0,True
+way,40819484,Rogers Playground,47.64271532,-122.32529830000001,park,,,False,EASTLAKE - WEST,0,,,,46.33,3.0,True
+way,32526883,Ross Playground,47.65985678,-122.36142279999999,park,,,False,FREMONT,0,,,,111.0,3.0,True
+way,31659491,Rotary Viewpoint,47.56037638947368,-122.37580818947369,park,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+way,332494497,Ruby Chow Park,47.54637793571429,-122.31504976071429,park,,,False,GEORGETOWN,0,,,,81.0,3.0,True
+node,13503327214,Rumford Beach,47.5678938,-122.2706218,park,,,False,LAKEWOOD/SEWARD PARK,0,,,,22.67,3.0,True
+way,1119200257,SUN Park,47.66326744,-122.27715036,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,60517403,Sacajawea Playground,47.6971107,-122.30831426,park,,,False,NORTHGATE,0,,,,335.0,3.0,True
+way,295867977,Saint Mark's Greenbelt,47.63112081818181,-122.3216827909091,park,,Q7589959,True,EASTLAKE - EAST,1,Silver Cloud Hotel - Seattle Lake Union,g60878-d123022,132.0,10.33,3.0,True
+way,53533391,Sakuma Viewpoint,47.65163410952381,-122.31498967142856,park,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,53600070,Salmon Bay Park,47.67957716486487,-122.38192736756758,park,,Q49556453,True,BALLARD NORTH,0,,,,112.67,3.0,True
+way,887429738,Salmon Cove Park and Shoreline Habitat,47.51093067857143,-122.30277378571428,park,,,False,,0,,,,,,
+way,166425180,Salmon Creek Park,47.4979285,-122.34333862000001,park,,,False,,0,,,,,,
+way,35157179,Salmon Creek Ravine Park,47.49126114418605,-122.35875574767441,park,,,False,,0,,,,,,
+way,360578762,Sandel Park,47.69529612,-122.35882278,park,,,False,GREENWOOD,0,,,,117.0,3.0,True
+way,296586218,School House Park,47.54250131428572,-122.37384527142856,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,49830903,Seacrest Park,47.58916066226415,-122.38003924905661,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,737732644,Seattle Children's Playgarden,47.587250749999995,-122.30167349999999,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,118121998,Seattle University Park,47.60696476,-122.31736235999999,park,,,False,FIRST HILL,4,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,198.0,3.0,True
+way,56073100,Secret Park,47.586659971428574,-122.24854617142857,park,,,False,,0,,,,,,
+way,31324455,Seola Park,47.500813981818176,-122.37419979090909,park,,Q49559680,True,ROXHILL/WESTWOOD/ARBOR HEIGHTS,0,,,,103.67,3.0,True
+way,159118102,Seven Hills Park,47.61789267058823,-122.31183919411764,park,,,False,CENTRAL AREA/SQUIRE PARK,2,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,164.0,3.0,True
+way,193501402,Shaffer Park,47.54295826,-122.29411488000001,park,,,False,NEW HOLLY,0,,,,39.67,3.0,True
+way,166425181,Shorewood Park,47.49685065714285,-122.36791432857142,park,,,False,,0,,,,,,
+way,56395184,Sierra Place,47.57328147142857,-122.28248872857144,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,87662538,Skyway Park,47.49345528409091,-122.24353593181819,park,,,False,,0,,,,,,
+way,56073084,Slater Park,47.584199257142856,-122.25295082857143,park,,,False,,0,,,,,,
+way,31870424,Solstice Park,47.53633897727273,-122.39048066818182,park,,,False,FAUNTLEROY SW,0,,,,19.67,3.0,True
+way,66649040,Soundview Terrace,47.64090024615385,-122.37150788461538,park,,,False,QUEEN ANNE,0,,,,343.67,3.0,True
+way,1155916210,Soundway Park,47.544165621428576,-122.34925792857143,park,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+way,184544066,South Atlantic Street End,47.58878575,-122.28541089999999,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,294615043,South Brighton Street End,47.54153082,-122.26046286,park,,,False,LAKEWOOD/SEWARD PARK,0,,,,22.67,3.0,True
+way,294623935,South Carver Street End,47.519409659999994,-122.25713232000001,park,,,False,RAINIER VIEW,0,,,,36.0,3.0,True
+way,184539622,South Charles Street End,47.59458285,-122.28714655,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,184539827,South Dearborn Street End,47.5957478,-122.28685808333334,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,294615041,South Eddy Street End,47.544938800000004,-122.25751228333333,park,,,False,LAKEWOOD/SEWARD PARK,0,,,,22.67,3.0,True
+way,294615040,South Holgate Street End,47.58648995,-122.28594203,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,294469893,South Irving Street End,47.591078,-122.2866331625,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,185035547,South Jackson Street End,47.599087614285715,-122.28588892857144,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,184543513,South Judkins Street End,47.59224656,-122.28687227,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,184620777,South King Street End,47.59793248333333,-122.28639134999999,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,294469891,South Main Street End,47.60012742,-122.2855206,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,184544522,South Massachusetts Public Shore,47.58765111666667,-122.28564561666667,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,184543442,South Norman Street End,47.59339025714286,-122.28734835714285,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,66649038,South Park Meadow,47.52086764,-122.32355646,park,,,False,SOUTH PARK,0,,,,45.0,3.0,True
+way,50622242,South Park Playground,47.52814465,-122.32404127,park,,,False,SOUTH PARK,0,,,,45.0,3.0,True
+way,1463243929,South Park Plaza,47.527972725000005,-122.31532651666667,park,,,False,,0,,,,,,
+way,1448489203,South Park Pump Station Park,47.53454551,-122.32544734000001,park,,,False,SOUTH PARK,0,,,,45.0,3.0,True
+way,13513921,South Passage Point Park,47.65214846875,-122.32256131875,park,en:South Passage Point Park,Q7568189,True,EASTLAKE - WEST,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,46.33,3.0,True
+way,294615046,South Willow Street End,47.54067035714286,-122.26170594285713,park,,,False,LAKEWOOD/SEWARD PARK,0,,,,22.67,3.0,True
+way,409292812,Southern Heights Park,47.495231849999996,-122.31602466,park,,,False,,0,,,,,,
+way,49734706,Spring Street Mini Park,47.61176329999999,-122.31246672,park,,,False,CENTRAL AREA/SQUIRE PARK,2,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,164.0,3.0,True
+way,66649039,Spruce Street Mini Park,47.60304306,-122.30469588000001,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,173107731,Steve Cox Memorial Park,47.51128204666667,-122.35221240000001,park,,,False,,0,,,,,,
+way,294906444,Stevens Place,47.61940495,-122.283558,park,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+node,2373886394,Stevens Place Park,47.5771099,-122.310412,park,,,False,NORTH BEACON HILL,0,,,,130.33,3.0,True
+way,66820434,Stevens Place Park,47.5772096,-122.310546375,park,,,False,NORTH BEACON HILL,0,,,,130.33,3.0,True
+way,66820433,Sturgus Park,47.59431784848485,-122.31472014242424,park,,,False,NORTH BEACON HILL,0,,,,130.33,3.0,True
+way,157446923,Summit Slope Park,47.61981475769231,-122.32497967307692,park,,Q122760323,True,CAPITOL HILL,9,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,399.33,3.0,True
+way,66984947,Sunset Hill Park,47.68394192786885,-122.4006645557377,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,75971720,Sunset Place,47.666677225,-122.35765656875,park,,,False,PHINNEY RIDGE,0,,,,35.0,3.0,True
+way,49734707,T. T. Minor Playground,47.6137387,-122.3105057,park,,,False,CENTRAL AREA/SQUIRE PARK,1,Silver Cloud Hotel - Seattle Broadway,g60878-d281658,139.0,164.0,3.0,True
+way,66218128,Tashkent Park,47.62382972222222,-122.32348726666666,park,,Q122688056,True,CAPITOL HILL,3,EVEN Hotel Seattle Downtown - Lake Union by IHG,g60878-d13668258,127.0,399.33,3.0,True
+way,937344336,Taylor Creek Headwaters,47.502915189999996,-122.25625586999999,park,,,False,RAINIER VIEW,0,,,,36.0,3.0,True
+way,399771534,Terminal 102 Park,47.56989850769231,-122.34898305128205,park,,,False,COMMERCIAL HARBOR ISLAND,0,,,,3.33,3.0,True
+way,399781440,Terminal 115 Park,47.54170596666666,-122.33522576666667,park,,,False,SOUTH PARK,0,,,,45.0,3.0,True
+way,238131125,Terminal 18 Park,47.57285487857143,-122.35423706428571,park,,,False,COMMERCIAL HARBOR ISLAND,0,,,,3.33,3.0,True
+way,49734705,Terry Pettus Park,47.636713727272735,-122.32933002727273,park,,Q7704910,True,SLU/CASCADE,1,Silver Cloud Hotel - Seattle Lake Union,g60878-d123022,132.0,277.67,3.0,True
+way,174856218,The Park at Onni South Lake Union,47.61941862,-122.3348747,park,,,False,SLU/CASCADE,25,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+way,253552729,The Quad,47.6572189,-122.30745298,park,en:University of Washington Quad,Q47090840,True,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,14210847,Thomas C. Wales Park,47.640234783333334,-122.34503833333333,park,,,False,QUEEN ANNE,0,,,,343.67,3.0,True
+way,171725296,Thomas Street Mini Park,47.62097808888889,-122.32636862222222,park,,,False,CAPITOL HILL,8,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,399.33,3.0,True
+way,305589496,Thorndyke Park,47.63489475,-122.390129028125,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,1464057384,Thornton Creek Natural Area,47.71507908666667,-122.29884034,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,37299975,Thornton Creek Water Quality Channel,47.70197285954198,-122.32422343435114,park,,,False,NORTHGATE,1,Hampton Inn & Suites by Hilton Seattle/Northgate,g60878-d10627376,122.0,335.0,3.0,True
+way,37623411,Thyme Patch Park,47.6707451,-122.39521687142857,park,,,False,BALLARD SOUTH,0,,,,239.67,3.0,True
+way,101677291,Tilikum Place,47.61836112857143,-122.34746708571429,park,en:Tilikum Place,Q7802152,True,SLU/CASCADE,24,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+way,296586215,Triangle Park,47.54299702,-122.36994616,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,471188213,Triangle Park,47.54168524166667,-122.29338299166666,park,,,False,NEW HOLLY,0,,,,39.67,3.0,True
+way,295288784,Troll's Knoll Park,47.65158314705883,-122.3474325117647,park,,,False,FREMONT,2,Hotel Hotel,g60878-d3440163,43.0,111.0,3.0,True
+way,57386820,Trolley Hill Park,47.6350487,-122.34711134,park,,,False,QUEEN ANNE,1,Hampton Inn & Suites Seattle-Downtown,g60878-d123036,131.0,343.67,3.0,True
+way,1382283520,Trudy's Triangle,47.57659373333333,-122.28612563333334,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,80061505,Tukwila Community Center Park,47.490786291666666,-122.27873165416666,park,,,False,,0,,,,,,
+way,76744203,Twin Ponds Park,47.739649633333336,-122.33059536190476,park,,,False,,0,,,,,,
+way,764113867,Tổ Đình Việt Nam;Vietnamese Cultural Center,47.537836930000005,-122.36259121,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,69153438,Union Station Square,47.59935853,-122.33011269,park,,,False,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+way,69153441,University Circle,47.671855570000005,-122.27540339500001,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,349614943,University Lake Shore Place,47.719063616666666,-122.28008308333334,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,53615747,University Playground,47.66445812222222,-122.31956933333332,park,,,False,UNIVERSITY,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,247.33,3.0,True
+way,368569221,University Street Parklet,47.61288471176471,-122.32377122352942,park,,,False,CAPITOL HILL,17,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,399.33,3.0,True
+way,338886326,Urban Triangle Park,47.61691394,-122.33791097999999,park,,,False,SLU/CASCADE,31,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+way,69153432,Ursula Judkins Viewpoint,47.632212162962965,-122.3901752925926,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,56176618,Van Asselt Park,47.539667921052626,-122.29339536315788,park,,,False,NEW HOLLY,0,,,,39.67,3.0,True
+way,14026690,Victor Steinbrueck Park,47.610116955555554,-122.34375888888889,park,,Q7926370,True,DOWNTOWN COMMERCIAL,29,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+way,69708554,Victory Creek Park,47.7093482625,-122.315404375,park,,,False,NORTHGATE,0,,,,335.0,3.0,True
+way,69708562,Victory Heights Playground,47.705729668000004,-122.307839988,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,1099979001,Vietnam Veterans Memorial Park,47.52015357777778,-122.30190912222221,park,,,False,,0,,,,,,
+way,69200843,View Park,47.60387178,-122.32563384,park,,,False,FIRST HILL,15,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,198.0,3.0,True
+way,498701167,View Point Park,47.564017215,-122.29862475499999,park,,,False,CLAREMONT/RAINIER VISTA,0,,,,38.0,3.0,True
+way,69708557,View Ridge Park,47.6803648375,-122.2807260375,park,,Q49575135,True,SANDPOINT,0,,,,166.0,3.0,True
+way,296586212,Viewpoint Park,47.54876577142857,-122.37146206428572,park,,,False,HIGH POINT,0,,,,37.33,3.0,True
+way,409581625,Vintners Park,47.64841795,-122.35305641666667,park,,,False,QUEEN ANNE,2,Hotel Hotel,g60878-d3440163,43.0,343.67,3.0,True
+way,51809160,Viretta Park,47.618607706666666,-122.28198797333333,park,,Q7933704,True,MADRONA/LESCHI,0,,,,86.0,3.0,True
+way,29897483,Virgil Flaim Park,47.71788113333333,-122.29936061666666,park,,,False,LAKECITY,0,,,,158.67,3.0,True
+way,13800188,Volunteer Park,47.63107503333333,-122.31690846,park,en:Volunteer Park (Seattle),Q7941040,True,CAPITOL HILL,1,Silver Cloud Hotel - Seattle Lake Union,g60878-d123022,132.0,399.33,3.0,True
+way,51809162,Waldo J. Dahl Park,47.68504168888889,-122.29944715555555,park,,Q49481656,True,SANDPOINT,0,,,,166.0,3.0,True
+way,158265918,Wallingford Playfield,47.6584731875,-122.3376626375,park,,,False,WALLINGFORD,1,Staybridge Suites Seattle - Fremont by IHG,g60878-d6610266,149.0,94.33,3.0,True
+way,75002679,Wallingford Steps,47.6471640875,-122.3364067,park,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+way,49100266,Wallingford Triangle Park,47.652977375,-122.328954075,park,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+way,54144516,War Garden Public Park,47.66551842857143,-122.35292188571428,park,,,False,PHINNEY RIDGE,0,,,,35.0,3.0,True
+way,53371551,Ward Springs Park,47.62779838,-122.34918434000001,park,,,False,QUEEN ANNE,7,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,343.67,3.0,True
+way,797212812,Washington International School Preschool Park,47.73395235714286,-122.34381927142856,park,,,False,NORTHGATE,0,,,,335.0,3.0,True
+way,75010395,Washington Street Boat Landing,47.600935,-122.33626311666667,park,,Q116424420,True,PIONEER SQUARE,13,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+way,57883614,Waterfall Garden,47.60019218,-122.3320171,park,,Q28153990,True,PIONEER SQUARE,11,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,77.33,3.0,True
+way,1334956995,Waterfront Park,47.6041230771028,-122.33900164205608,park,en:Waterfront Park (Seattle),Q7974088,True,DOWNTOWN COMMERCIAL,20,Executive Hotel Pacific Downtown Seattle,g60878-d100547,93.0,297.33,3.0,True
+way,292807103,Waterway 1,47.65355844,-122.2807143,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,301417613,Waterway 15,47.653559175,-122.32452389375,park,,,False,WALLINGFORD,2,"Staypineapple, University Inn, University District",g60878-d100581,105.0,94.33,3.0,True
+way,264848182,Waterway 18 Park,47.6492743625,-122.331542825,park,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+way,343523307,Waterway 21,47.64735624,-122.33982504666666,park,,,False,WALLINGFORD,2,Hotel Hotel,g60878-d3440163,43.0,94.33,3.0,True
+way,328488998,Waterway 22,47.6480169,-122.34261394,park,,,False,WALLINGFORD,2,Hotel Hotel,g60878-d3440163,43.0,94.33,3.0,True
+way,462865832,Waterway 23,47.6486833,-122.3467826,park,,,False,FREMONT,2,Hotel Hotel,g60878-d3440163,43.0,111.0,3.0,True
+way,58740248,Waterway 5 Park,47.62696866428571,-122.33437372857144,park,,,False,SLU/CASCADE,8,citizenM Seattle South Lake,g60878-d15236226,90.0,277.67,3.0,True
+way,75010388,Weather Watch Park,47.567468383333335,-122.40984518333333,park,,,False,ALKI,0,,,,34.0,3.0,True
+way,75010393,Webster Park,47.67769925714286,-122.39757807142857,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,913587104,Wedgwood Pocket Park,47.69111746,-122.29098702000002,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,419546359,Wedgwood Square,47.68819083030303,-122.29477464848485,park,,,False,SANDPOINT,0,,,,166.0,3.0,True
+way,1471546850,Wehrell's Lookout,47.568975800000004,-122.27453803333333,park,,,False,LAKEWOOD/SEWARD PARK,0,,,,22.67,3.0,True
+way,1049804467,West Bertona Street End,47.650535375,-122.41825957500001,park,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+way,52563649,West Ewing Mini Park,47.65213919999999,-122.36071349999999,park,,,False,QUEEN ANNE,1,Hotel Hotel,g60878-d3440163,43.0,343.67,3.0,True
+way,306759590,West Gateway Park,47.63513952,-122.30183316,park,,,False,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,546458989,West Mercer Stairs Park,47.62460218333334,-122.364264675,park,,,False,QUEEN ANNE,2,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,40833028,West Montlake Park,47.64612400714286,-122.30944111785713,park,,Q7986019,True,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+way,49734704,West Queen Anne Playfield,47.63569343333333,-122.35991914166668,park,,,False,QUEEN ANNE,0,,,,343.67,3.0,True
+way,31870890,Westcrest Park,47.521561588888886,-122.34131018333333,park,,Q49579222,True,HIGHLAND PARK,0,,,,53.67,3.0,True
+way,8097291,Westlake Park,47.610986385000004,-122.336987575,park,en:Westlake Park (Seattle),Q7988988,True,DOWNTOWN COMMERCIAL,33,Belltown Inn,g60878-d1101223,82.0,297.33,3.0,True
+way,75978288,Westlake Square,47.61361592142857,-122.33729787142856,park,,Q16903149,True,SLU/CASCADE,36,Travelodge by Wyndham Seattle by the Space Needle,g60878-d100574,76.0,277.67,3.0,True
+way,1122954026,Westminster Park,47.73758794,-122.35028668,park,,,False,,0,,,,,,
+way,521070945,Westminster Triangle Park,47.7374127,-122.35293304,park,,,False,,0,,,,,,
+way,703793733,White Center Heights Park,47.51050280526315,-122.34403248421052,park,,,False,,0,,,,,,
+way,60713727,William Grose Park,47.618035157142856,-122.2929003,park,,,False,CENTRAL AREA/SQUIRE PARK,0,,,,164.0,3.0,True
+way,159118103,Williams Place,47.61977559166667,-122.31332537499999,park,,,False,CAPITOL HILL,1,The Boylston Hotel Capitol Hill,g60878-d34247123,89.0,399.33,3.0,True
+way,160548892,Windermere Park,47.66524077692308,-122.26747876153846,park,,Q49581929,True,SANDPOINT,0,,,,166.0,3.0,True
+way,490766132,Wingard Court North Street End,47.727631442857145,-122.35136937142856,park,,,False,BITTERLAKE,0,,,,130.0,3.0,True
+way,25807525,Wisteria Park,47.6004720875,-122.3124698625,park,,Q119459067,True,JUDKINS PARK/NORTH BEACON HILL,0,,,,72.67,3.0,True
+way,799503882,Woodbine Park,47.706949458333334,-122.379088525,park,,,False,BALLARD NORTH,0,,,,112.67,3.0,True
+way,8097142,Woodland Park,47.670438639393936,-122.3438769530303,park,,Q2388076,True,PHINNEY RIDGE,0,,,,35.0,3.0,True
+way,521393270,Yesler Terrace Park,47.601279514285714,-122.3217663392857,park,,,False,CHINATOWN/INTERNATIONAL DISTRICT,4,Hotel Sorrento,g60878-d100569,127.0,168.33,3.0,True
+way,521395923,Yesler Terrace Pocket Park,47.60250522,-122.3201683,park,,,False,FIRST HILL,5,Inn at Virginia Mason,g60878-d100538,101.0,198.0,3.0,True
+way,56395160,York Park,47.57049272,-122.29548092,park,,,False,CLAREMONT/RAINIER VISTA,0,,,,38.0,3.0,True
+way,336930534,York Playground,47.5727851,-122.29083147000001,park,,,False,MOUNT BAKER,0,,,,108.67,3.0,True
+way,53333108,həʔapus Village Park and Shoreline Habitat,47.55784146834532,-122.34988070431655,park,,,False,COMMERCIAL DUWAMISH,0,,,,7.67,3.0,True
+way,400331208,sbəq̓ʷaʔ Park and Shoreline Habitat,47.5603838125,-122.3439238625,park,,,False,SODO,0,,,,117.33,3.0,True
+way,363207055,t̓ałt̓ałucid Park and Shoreline Habitat,47.533622227777784,-122.32303078055556,park,,,False,SOUTH PARK,0,,,,45.0,3.0,True
+way,395691258,t̓uʔəlaltxʷ Village Park and Shoreline Habitat,47.567490879999994,-122.35169839,park,,,False,COMMERCIAL DUWAMISH,0,,,,7.67,3.0,True
+node,2922455632,28th Avenue West Viewpoint,47.6317641,-122.3930556,viewpoint,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+node,432763100,Admiral Way Viewpoint,47.580697,-122.3767802,viewpoint,,,False,NORTH ADMIRAL,0,,,,65.0,3.0,True
+way,50321788,Bagley Viewpoint,47.643050200000005,-122.31845205,viewpoint,,,False,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+node,1237958085,Birds Nest 1,47.6570126,-122.4219436,viewpoint,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+node,1237958883,Birds Nest 2,47.6569655,-122.4216865,viewpoint,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+node,1724758561,East Portal View,47.5904234,-122.2889593,viewpoint,,,False,MADRONA/LESCHI,0,,,,86.0,3.0,True
+node,458642877,Ella Bailey Overlook,47.6402026,-122.3907097,viewpoint,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+node,544331649,Elliott Bay Overlook,47.6315253,-122.3957251,viewpoint,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+node,13800006387,Henry M. Jackson Viewpoint,47.6597386,-122.4135556,viewpoint,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+node,693337509,Kerry Park,47.6294074,-122.3599259,viewpoint,,,False,QUEEN ANNE,2,Mediterranean Inn,g60878-d258824,91.0,343.67,3.0,True
+way,191328703,Kite Hill,47.645321175,-122.3363613625,viewpoint,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+node,3667766956,Lake View Point,47.6445799,-122.334518,viewpoint,,,False,WALLINGFORD,0,,,,94.33,3.0,True
+node,1237960512,Lawton Point,47.656408,-122.4205355,viewpoint,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+node,5718338235,Lookout,47.5135968,-122.2680225,viewpoint,,,False,RAINIER VIEW,0,,,,36.0,3.0,True
+node,1237943012,Lookout Bench,47.6597206,-122.4286843,viewpoint,,,False,MAGNOLIA,0,,,,81.0,3.0,True
+node,10935410391,Louisa Boren Overlook,47.6345142,-122.312497,viewpoint,,,False,MONTLAKE/PORTAGE BAY,0,,,,38.33,3.0,True
+node,5718337803,Overlook,47.5128989,-122.266212,viewpoint,,,False,RAINIER VIEW,0,,,,36.0,3.0,True
+node,5813034353,Pier 70 Viewpoint,47.6149211,-122.3573479,viewpoint,,,False,BELLTOWN,6,Belltown Inn,g60878-d1101223,82.0,141.33,3.0,True
+node,8409709901,Rainbow Point,47.6825377,-122.3205062,viewpoint,,,False,ROOSEVELT/RAVENNA,0,,,,248.33,3.0,True
+node,754182049,Rotary Viewpoint,47.560967,-122.375682,viewpoint,,,False,NORTH DELRIDGE,0,,,,35.67,3.0,True
+node,5718338232,Terrace Overlook,47.5122983,-122.2665979,viewpoint,,,False,RAINIER VIEW,0,,,,36.0,3.0,True
+way,224310145,View Terrace,47.661104566666666,-122.35678297777778,viewpoint,,,False,FREMONT,0,,,,111.0,3.0,True
+way,40790430,Volunteer Park Water Tower,47.62902640952381,-122.31457311904762,viewpoint,,,False,CAPITOL HILL,0,,,,399.33,3.0,True
+node,3503649443,Waterway 21 Viewpoint,47.6473465,-122.3397606,viewpoint,,,False,WALLINGFORD,2,Hotel Hotel,g60878-d3440163,43.0,94.33,3.0,True
+way,607816885,Westcrest Park Viewpoint,47.523071,-122.34341425,viewpoint,,,False,HIGHLAND PARK,0,,,,53.67,3.0,True
+way,8097127,Woodland Park Zoo,47.66812698857143,-122.35092907142857,zoo,en:Woodland Park Zoo,Q8032871,True,PHINNEY RIDGE,0,,,,35.0,3.0,True

@@ -11,7 +11,7 @@ URL = (
     "SPD_Boundaries/FeatureServer/0/query"
 )
 
-OUTPUT = Path("cache/person2/seattle_neighborhoods.geojson")
+OUTPUT = Path("static_data/seattle_neighborhoods.geojson")
 METADATA = Path("cache/person2/neighborhoods_metadata.json")
 
 OUTPUT.parent.mkdir(parents=True, exist_ok=True)
