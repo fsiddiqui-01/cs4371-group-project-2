@@ -105,7 +105,7 @@ with st.sidebar:
              "best_month": "Best month to visit", "places": "Places to visit"}
     shown = [("Looking for", kinds.get(st.session_state.state["intent"])),
              ("City", c.get("city")),
-             ("Check-in", pd.to_datetime(c["check_in"]).strftime("%-d %b %Y") if c.get("check_in") else None),
+             ("Check-in", (lambda d: f"{d.day} {d.strftime('%b %Y')}")(pd.to_datetime(c["check_in"])) if c.get("check_in") else None),
              ("Nights", c.get("nights")),
              ("Guests", c.get("guests")),
              ("Budget", f"${c['max_price_per_night']:,.0f} a night" if c.get("max_price_per_night") else None),
