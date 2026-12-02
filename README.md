@@ -20,6 +20,10 @@ python3 to_raw.py            # cache -> raw.parquet
 python3 clean_summarize.py   # cleaning, categories, neighbourhood_month.parquet, t1_summary.txt
 python3 task2.py july        # outlook CSV and summary for any month name or number
 
+incident cahe file: 
+https://drive.google.com/drive/folders/1PlCEYOYmb6WelSXcfEzrvA2or7CvU-_G?usp=drive_link
+
+
 ## Task 5 web app and Task 7 evaluation (Person 4)
 Needs Python 3.9+ and the packages in requirements.txt:
 python3 -m pip install -r requirements.txt
